@@ -1,0 +1,27 @@
+{
+  "title": "Candidate planets, failed stars and other faint bodies from open data",
+  "upload_type": "dataset",
+  "description": "<p>A catalog of 288 faint bodies that seem to be out there: 131 candidate planets of other stars, 95 failed stars (brown dwarfs), 64 of them alone and 31 in wide pairs, and 62 other bodies (companions of stars, hidden stars, lens events, small worlds past Saturn, one planet with two suns, and one pair of stars that something keeps dimming). They were found in measurements that space agencies and observatories had already made public, among them TESS, Gaia, SPHEREx, WISE, Euclid, Webb, HARPS and KMTNet. 161 of them are on no list we could read, 115 are on somebody's list as a maybe, and 12 belong to somebody else. 30 have not been through a second check yet. The record also holds 98 things that looked good and died, 450 entries with credit to others, the methods and the programs.</p><p>Every entry is a candidate. No astronomer has reviewed any of it, and nothing was tested with a new measurement.</p><p>Edward Roske directed the work and is responsible for the findings. AI use: Claude (model Claude Opus 5.6), an AI made by Anthropic, did much of the finding and verification, and wrote the programs and the text.</p>",
+  "creators": [
+    {
+      "name": "Roske, Edward"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "2026-12-25",
+  "language": "eng",
+  "keywords": [
+    "exoplanets",
+    "brown dwarfs",
+    "candidates",
+    "TESS",
+    "Gaia DR4",
+    "SPHEREx",
+    "radial velocities",
+    "microlensing",
+    "trans-Neptunian objects",
+    "AI-assisted research"
+  ],
+  "notes": "Data, text and pictures: CC BY 4.0. Code: MIT license. Single values from Gaia (ESA) stay under CC BY-NC 3.0 IGO. The archives ask for their own credit, see DATA_CREDITS.md."
+}

@@ -1,0 +1,99 @@
+name,what_we_thought,what_killed_it,who_checked,verdict
+TIC 219018744,A planet with a year of 77.751 days,"The light is lost 13.4 arcseconds away, on a second star bound to this one, and that star is itself a pair.","skeptic killyears, 25 Dec 14:38",dead
+TIC 359683436 (CD-43 8016),A planet seen in dips and speeds,A star 28 arcseconds away is the one that dims.,"skeptic killyears, 25 Dec 14:38",dead
+"TIC 381726880, year of 18.118 days",A planet with a year of 18.118 days,Two dips are missing where that year needs them. The year of 36.236 days fits and is in finds.csv.,"skeptic killrare, 25 Dec 14:34",dead
+TOI-6577.01,A corrected year of 104.28 days for a planet on NASA's list,"It is a pair of stars: Gaia's speeds swing by 38 km/s, and ESA's table has an orbit of 26.07 days.","skeptic killpin, 25 Dec 14:44",dead
+TOI-4958.01,A corrected year of 26.744 days for a planet on NASA's list,"The dips are V-shaped, and the lost light fits a faint star 5.3 arcseconds away better than the bright one. Others had the year before us: ExoFOP user vincent and arXiv 2611.03019, which calls it probably not a planet.","skeptic killpin, 25 Dec 14:52",dead
+TOI-6482.01,A corrected year of 20.048 days for a planet on NASA's list,"Rough speeds hint at about 160 Jupiters, a small star. The year itself was already in arXiv 2611.03019.","skeptic killpin, 25 Dec 14:46",probably not a planet
+TIC 468401583,A one-dip planet with speeds (NEID),"A pair of stars behind it, on a stretched orbit of 44.53 days, makes two different V-shaped dips.","search gtran, 25 Dec 12:57",dead
+61 Cygni A,The one dip a volunteer had posted,"Both dips are glitches of the camera (shaky pointing, restart after a gap).","search gtran, 25 Dec 13:21",dead
+23 Cassiopeiae (TIC 275361674),A planet with a year of 33.654 days,It is a known pair of stars with a lap of 33.75 days.,"search gtran, 25 Dec 13:27",dead
+HD 152006 (TIC 170692379),A planet with a year of 31.283 days,Gaia's speeds swing by 24 km/s on the clock of the dips: a small star.,"search gtran, 25 Dec 13:57",dead
+HD 8380 (TIC 439468243),A planet with a year of 27.845 days,Gaia's speeds swing by 18 km/s on the clock of the dips: a small star.,"search gtran, 25 Dec 13:57",dead
+TIC 147035057,A planet with a year of 37.315 days,Gaia's speeds swing by 17 km/s on the clock of the dips: a small star.,"search gtran, 25 Dec 13:57",dead
+TIC 412119488,A planet with a corrected year,Gaia's speeds scatter by 26 km/s. That is a second star.,"search gtran, 25 Dec 14:10",dead
+TIC 286969201,A planet with a corrected year,Gaia's speeds scatter by 22.5 km/s. That is a second star.,"search gtran, 25 Dec 14:10",dead
+TOI-706,A planet with a corrected year,Gaia's speeds scatter by 21.7 km/s. That is a second star.,"search gtran, 25 Dec 14:10",dead
+TIC 317107805,A planet with a corrected year,Gaia's speeds scatter by 12.8 km/s. That is a second star.,"search gtran, 25 Dec 14:10",dead
+TIC 403113935,A planet with a corrected year,Gaia's speeds scatter by 20 km/s. That is a second star.,"search gtran, 25 Dec 14:10",dead
+TOI-2008,A planet with a corrected year,Gaia's speeds scatter by 11 km/s on an orbit of 51.7 days: a second star.,"search gtran, 25 Dec 14:34",dead
+TIC 159730525,A planet with a corrected year,Gaia's speeds point to about 100 Jupiters: a small star.,"search gtran, 25 Dec 14:34",dead
+TIC 260703820,A planet with a corrected year,"The light is lost 14 to 17 arcseconds away, and the star has a heavy unseen companion.","search gtran, 25 Dec 14:30",dead
+TIC 321225530,A planet with a year of 3.881 days,"Odd and even dips differ (1.59 and 1.39%), and there is a smaller dip half a lap later: two stars.","search toi6, 25 Dec 06:50",dead
+TIC 188128726,A planet with a year of 6.645 days,A second dip half a lap later: two stars with a lap of 3.32 days.,"search toi6, 25 Dec 06:50",dead
+TIC 4784880,A planet with a year of 2.538 days,A second dip half a lap later at 14 sigma: two stars.,"search toi6, 25 Dec 06:50",dead
+CD-47 1026,A planet that crosses its star rarely,A star about 20 arcseconds away dims.,"search trove, 25 Dec 07:55",dead
+TIC 144621694,A planet that crosses its star rarely,A star about 20 arcseconds away dims.,"search trove, 25 Dec 07:55",dead
+TYC 6792-670-1,A planet that crosses its star rarely,A star about 20 arcseconds away dims.,"search trove, 25 Dec 07:55",dead
+TYC 7530-365-1,A planet that crosses its star rarely,A companion star is the likelier culprit; odds of a planet 10%.,"search trove, 25 Dec 07:55",dead
+HATS598-010,A planet in the HATSouth lists of dimming stars,Dips of 2.4% and no swing: a hidden pair of stars.,"search rawstep, 25 Dec 10:10 to 12:22",dead
+HATS608-001,A planet in the HATSouth lists of dimming stars,Dips of 0.9% and no swing: light of a hidden pair of stars.,"search rawstep, 25 Dec 10:10 to 12:22",dead
+HATS511-001,A planet in the HATSouth lists of dimming stars,The shape of the lines moves with the speeds: a hidden pair of stars.,"search rawstep, 25 Dec 10:10 to 12:22",dead
+HATS606-001,A planet in the HATSouth lists of dimming stars,The light is lost 10 to 16 arcseconds away.,"search rawstep, 25 Dec 10:10 to 12:22",dead
+HATS602-017,A planet in the HATSouth lists of dimming stars,The light is lost 10 to 16 arcseconds away.,"search rawstep, 25 Dec 10:10 to 12:22",dead
+HATS698-041,A planet in the HATSouth lists of dimming stars,Gaia cannot fit it as one star: a pair.,"search rawstep, 25 Dec 10:10 to 12:22",dead
+HATS745-004,A planet in the HATSouth lists of dimming stars,Two stars 0.1 to 0.2 arcseconds apart.,"search rawstep, 25 Dec 10:10 to 12:22",dead
+HATS600-004,A planet in the HATSouth lists of dimming stars,"Gaia has no proper distance for it, and it may be a giant star.","search rawstep, 25 Dec 10:10 to 12:22",dead
+HATS557-026,A planet in the HATSouth lists of dimming stars,A faint star in a crowded field. A planet could not be shown.,"search rawstep, 25 Dec 10:10 to 12:22",dead
+HATS554-059,A planet in the HATSouth lists of dimming stars,"Three nights only, and the speeds run out of step with the dips.","search rawstep, 25 Dec 10:10 to 12:22",dead
+HATS598-003,A planet in the HATSouth lists of dimming stars,"No swing on the dip clock, but a drift of 14 m/s a day: a hidden companion.","search rawstep, 25 Dec 10:10 to 12:22",dead
+NOI-103959,A planet on the NGTS survey's list,Two sets of dips in each lap: two stars.,"search rawstep, 25 Dec 09:12",dead
+NOI-104776,A planet on the NGTS survey's list,V-shaped dips on a spinning star: two stars.,"search rawstep, 25 Dec 09:12",dead
+NOI-105438,A planet on the NGTS survey's list,Odd and even dips differ at 5 sigma: two stars.,"search rawstep, 25 Dec 09:12",dead
+NOI-101429,A planet on the NGTS survey's list,V-shaped dips and no swing: probably a pair of stars behind it.,"search rawstep, 25 Dec 09:12",dead
+"TOI-7453, extra clock of 5.557 days",Another planet beside the listed one,"The light is lost 31 to 43 arcseconds away, where another star sits.","search leftover, 25 Dec 09:40",dead
+"TOI-6078, extra clock of 6.298 days",Another planet beside the listed one,The light is lost far away from the star.,"search leftover, 25 Dec 09:40",dead
+"TOI-4852, extra clock of 2.734 days",Another planet beside the listed one,The dips last 6.1 hours. A planet there needs 3.0 at most.,"search leftover, 25 Dec 09:40",dead
+TOI-2670,The weight of a listed planet,"Two stars 0.2 arcseconds apart, so nobody can say which one swings.","search toi6, 25 Dec 06:28",dead
+TOI-4923,The weight of a listed planet,"The dips look good (90%), but the swing was not shown (60%).","search toi6, 25 Dec 06:28",not shown
+TOI-2479,The weight of a listed planet,"The dips look good, but the swing was not shown (60%).","search toi6, 25 Dec 06:28",not shown
+TOI-3430.01,The weight of a listed planet,Can't tell (55%).,"skeptic kill3, 25 Dec 06:55",can't tell
+TOI-1215,Another planet beside the listed one,Two near-equal stars.,"search siblings, 24 Dec 19:58",dead
+HD 206387,A planet in speeds and positions,"24% of 54 similar double stars show a wave as strong in Gaia's positions, so the wave means nothing here.","search joint, 25 Dec 09:36",dead
+J2001-7248 as a partner of Epsilon Pavonis,A cold failed star that travels with a bright star,Its motion differs from the star's by 28 thousandths of an arcsecond a year (5 sigma). A chance neighbor. The failed star itself is in finds.csv.,"skeptic epspav, 25 Dec 11:38",dead
+CD-35 983,A giant planet in speeds (a step of 122 m/s),The spectra had been measured with the wrong template for half of the nights. Each half alone is flat.,"search deep, 25 Dec 05:25",dead
+HD 8038,"A planet with a year of 1,367 days",The speeds follow the calcium light of the star: a magnetic cycle.,"search joint, 25 Dec 10:55",dead
+L 513-23,A planet of a red dwarf,The wave is the spin of the star.,"skeptic killred, 25 Dec 07:12",dead
+SIPS J1141-3624,A planet of 2.5 Earths or more,Not proven (60%): it failed two of our marks.,"skeptic killred, 25 Dec 07:12",not shown
+HIP 21934,A planet with a year of 290 days,The magnetic cycle of the star can fake it (25%).,"search speeds2, 25 Dec 06:55",not shown
+"Luyten's Star, slow wave",A third planet,Gone as soon as two known slow signals are taken into account.,"round one, 24 Dec 20:18",dead
+GJ 412 A,A companion in speeds and positions,The pull of its known partner star explains it.,"search joint, 25 Dec 11:25",dead
+Ross 248,A companion in speeds and positions,"It dies as soon as a simple bend is allowed: near, fast stars drift that way by themselves.","search joint, 25 Dec 11:30",dead
+G 204-58,A companion in speeds and positions,It dies as soon as a simple bend is allowed.,"search joint, 25 Dec 11:30",dead
+TIC 38005437,A failed star of 48 Jupiters from tides,The second dip did not hold up.,"search weigh, 25 Dec 03:50",dead
+HD 38194,A small companion in positions,A false alarm: two small stars.,"search dark, 25 Dec 05:14",dead
+HD 4875,A planet of two suns,A third star.,"search twosuns, 25 Dec 06:05",dead
+MCC 549,A giant planet in positions,Two near-equal stars.,"skeptic check6, 24 Dec 20:39",dead
+HD 81408,A giant planet in positions,A known pair of stars (WSI 73).,"skeptic check6, 24 Dec 20:39",dead
+L 32-8 and L 32-9,Giant planets in positions,The two stars pull on each other.,"skeptic check6, 24 Dec 20:39",dead
+GJ 896 A b,A published planet we tried to see in Gaia's positions,"No wobble, to within 0.02 thousandths of an arcsecond, where 0.5 was expected. ESA said so before us.","round one, 24 Dec",not seen
+HD 9986,A planet in an 8.5-year wave,"The star's magnetism moves in step with it, and the odds of luck are up to 1 in 4.","skeptic check8, 24 Dec 20:26",weak
+GJ 215,A planet in positions,The drift since 1991 adds nothing.,"skeptic check1, 24 Dec 19:46",weak
+GJ 676 B,A planet in positions,"The weight stays open from 0.2 to 7.5 Jupiters, and there are no speeds.","skeptic check3, 24 Dec 20:04",weak
+BY Draconis C,A planet in positions,The lap stays open.,"skeptic check3, 24 Dec 20:04",weak
+APMPM J0237-5928,A planet in positions,"The bend is real, but it only gives a floor for the weight.","skeptic check2, 24 Dec 20:00",weak
+"TIC 468754960, third body",A failed star that pulls on a pair of stars,The third body is a normal star of about one Sun.,"search triple, 25 Dec 14:14",dead
+KMT-2016-BLG-1110,A giant planet that bends the light of a far star,"Two ordinary stars explain it: weight ratio 0.64 (0.61 to 0.69), spacing 0.70 to 0.77, 13 to 14 days. We leave 1% for a planet. It is probably one of the 91 unnamed double stars that a paper set aside (arXiv 2401.04256).","skeptic kill1110, 25 Dec 17:14",dead
+KMT-2018-BLG-0010,A light companion (0.6 to 3% of the weight of its star) in the double spike of a flare,"An ordinary pair of stars fits better (1,100 against 1,297 in chi-square) as soon as the far star gets a size. Our search had used a far star without one.","skeptic kill0010, 25 Dec 17:01",dead
+KMT-2024-BLG-1682,A planet that bends the light of a far star,It changed color like an outburst of a small hot star (dwarf nova).,"lens/model, 25 Dec 12:23",dead
+KMT-2025-BLG-2342,A planet that bends the light of a far star,The companion weighs 5 to 22% of the star: a failed star or a star.,"lens/model, 25 Dec 02:57",dead
+KMT-2025-BLG-2866,A planet that bends the light of a far star,The companion weighs 5 to 16% of the star: a failed star or a star.,"lens/model, 25 Dec 02:57",dead
+KMT-2024-BLG-1051,A planet that bends the light of a far star,It rests on one 10% dip over two moonlit nights.,"lens/model, 25 Dec 02:57",weak
+KMT-2023-BLG-0082,A planet that bends the light of a far star,The companion could be a planet or a failed star.,"lens/model, 25 Dec 04:10",weak
+KMT-2021-BLG-1074,A planet that bends the light of a far star,Two stars.,"lens/model, 25 Dec 11:58",dead
+KMT-2021-BLG-2454,A planet that bends the light of a far star,One bad night in Chile.,"lens/model, 25 Dec 11:58",dead
+KMT-2021-BLG-2417,A planet that bends the light of a far star,The same bad night in Chile.,"lens/model, 25 Dec 11:58",dead
+KMT-2024-BLG-2823,A planet that bends the light of a far star,Bad nights in Australia.,"lens/model, 25 Dec 01:58",dead
+KMT-2024-BLG-1101,A planet that bends the light of a far star,The V-shaped dip is an eclipse of a pair of far stars.,"lens/model, 25 Dec 01:58",dead
+KMT-2025-BLG-0477,A planet that bends the light of a far star,A spotted or pulsing star behind the lens.,"lens/model, 25 Dec 01:18",dead
+KMT-2024-BLG-0863,A planet that bends the light of a far star,Two stars fit as well once one night is left out.,"lens/model, 25 Dec 05:52",can't tell
+KMT-2022-BLG-0571,A planet that bends the light of a far star,"There is a companion, but it can be a planet or a failed star.","lens/model, 25 Dec 05:52",can't tell
+KMT-2024-BLG-1237,A planet that bends the light of a far star,Too weak to say that the lens has no star.,"lens/model, 25 Dec 04:38",weak
+KMT-2022-BLG-0539,A planet that bends the light of a far star,Too weak to say that the lens has no star.,"lens/model, 25 Dec 04:38",weak
+KMT-2023-BLG-0286,A planet that bends the light of a far star,Too noisy.,"lens/model, 25 Dec 04:38",weak
+KMT-2020-BLG-0056,A planet that bends the light of a far star,Too noisy.,"lens/model, 25 Dec 04:38",weak
+Thirteen more KMTNet events,A planet that bends the light of a far star,Not one of them needs a planet.,"lens/model, 25 Dec 08:35",dead
+"TIC 53901695, as a planet with two suns","One dark body, about 2.25 Jupiters wide, that crossed both stars of a pair: three dips of 2% in one week of January 2019","The shadow is wide (about 1.4 million km) and lets light through, and the pair dims again and again: in 21 of 132 visits of Gaia, and 12 times in the TESS light. It is in finds.csv as an odd star pair","skeptic killtat2, 25 Dec 18:56",dead
+TIC 56639629,A planet with a year of 3.5619 days: dips that NASA had noted and that were still on time in the pictures of November and December 2026,"The lost light sits 14.8 arcseconds from the star, on a fainter star (Gaia magnitude 14.7)","star/newest, the finder's own test, 25 Dec 18:21",dead
+HD 66221 (TIC 332204965),A planet with a year of 3.4579 days: dips that NASA had noted and that were still on time in the pictures of November and December 2026,The lost light sits 27.6 arcseconds from the star,"star/newest, the finder's own test, 25 Dec 18:21",dead
+TIC 75818672,A planet: dips that NASA had noted and that were still on time in the pictures of November and December 2026,The star is a giant. Dips of 2.3 hours are too short for something that crosses it,"star/newest, the finder's own test, 25 Dec 18:21",dead
