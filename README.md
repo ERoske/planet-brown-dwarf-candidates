@@ -2,7 +2,7 @@
 
 **This is a list of things in open telescope data that may be planets of other stars, failed stars and other faint bodies. Edward Roske directed the work, is responsible for the findings, and used Claude, an AI, to do much of the finding and verification. No astronomer has checked it. If you think that something here is wrong, or that it is yours, please [open an issue](../../issues) on GitHub.**
 
-Version 2026-12-25
+Version 2026-12-25. Permanent copy and citation number: [doi.org/10.5281/zenodo.25647053](https://doi.org/10.5281/zenodo.25647053) ([newest version](https://doi.org/10.5281/zenodo.25647052)).
 
 This folder lists 288 faint bodies that seem to be out there. Nearly half are planets of other stars. We saw them in measurements that space agencies and observatories had already put in the open. The search ran for two days in December 2026, on one laptop.
 

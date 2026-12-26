@@ -7,6 +7,8 @@ authors:
     given-names: "Edward"
 version: "2026-12-25"
 date-released: "2026-12-25"
+doi: 10.5281/zenodo.25647053
+repository-code: "https://github.com/ERoske/planet-brown-dwarf-candidates"
 license:
   - CC-BY-4.0
   - MIT
