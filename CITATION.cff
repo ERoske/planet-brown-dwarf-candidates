@@ -5,6 +5,7 @@ type: dataset
 authors:
   - family-names: "Roske"
     given-names: "Edward"
+    orcid: "https://orcid.org/0009-0002-2502-356X"
 version: "2026-12-25"
 date-released: "2026-12-25"
 doi: 10.5281/zenodo.25647053

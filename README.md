@@ -94,7 +94,7 @@ For a planet known by speeds alone, get the star's public speeds from the DACE a
 
 ## Who did what
 
-Edward Roske directed the work and is responsible for the findings.
+Edward Roske (ORCID [0009-0002-2502-356X](https://orcid.org/0009-0002-2502-356X)) directed the work and is responsible for the findings.
 
 Claude, an AI made by Anthropic (the model was Claude Opus 5.6, running in Claude Code), did much of the finding and verification, and wrote the programs and these pages. Many copies of it worked side by side. Some searched. Others only tried to break what the searchers had. That is not the same as a review by people, because all the copies share the same habits and the same blind spots.
 
