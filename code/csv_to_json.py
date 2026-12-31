@@ -57,10 +57,12 @@ def group(row):
 def strongest(rows):
     """on no list, 90% or better, and the skeptic says "stands"; the faint partner in a wide pair is a failed star,
     and so is an unseen companion that weighs less than 80 Jupiters. A partner in a wide pair whose row says
-    "planet or failed star" gets a line of its own"""
+    "planet or failed star" gets a line of its own, and so does one that may weigh 80 Jupiters or more, because it
+    may be one of the lightest real stars"""
     names = {"planet": "planets", "planet candidate with two suns": "planets", "failed star": "failed stars",
              "wide pair": "failed stars", "solar-system body": "small worlds", "lens event": "lens events"}
-    out = dict.fromkeys(("all", "planets", "failed stars", "planets or failed stars", "hidden stars", "small worlds",
+    out = dict.fromkeys(("all", "planets", "failed stars", "planets or failed stars",
+                         "failed stars or the lightest stars", "hidden stars", "small worlds",
                          "lens events"), 0)
     for r in rows:
         if list_word(r) == LISTS[0] and verdict(r) == "stands" and float(r["chance_real"] or 0) >= 90:
@@ -70,6 +72,8 @@ def strongest(rows):
                 word = "planets or failed stars"
             elif r["kind"] == "companion of a star" and r["weight_unit"] == "Jupiters" and float(r["weight_high"] or 99) < 80:
                 word = "failed stars"
+            elif group(r) == "wide pair" and r["weight_unit"] == "Jupiters" and float(r["weight_high"] or 0) >= 80:
+                word = "failed stars or the lightest stars"
             out[word] += 1
     return out
 
