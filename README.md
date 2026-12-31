@@ -2,9 +2,9 @@
 
 **This is a list of things in open telescope data that may be planets of other stars, failed stars and other faint bodies. Edward Roske directed the work, is responsible for the findings, and used Claude, an AI, to do much of the finding and verification. No astronomer has checked it. If you think that something here is wrong, or that it is yours, please [open an issue](../../issues) on GitHub.**
 
-Version 2026-12-31.5. Permanent copy and citation number: [doi.org/10.5281/zenodo.25647052](https://doi.org/10.5281/zenodo.25647052) always leads to the newest version. The first version, of 25 December 2026, is [doi.org/10.5281/zenodo.25647053](https://doi.org/10.5281/zenodo.25647053).
+Version 2026-12-31.6. Permanent copy and citation number: [doi.org/10.5281/zenodo.25647052](https://doi.org/10.5281/zenodo.25647052) always leads to the newest version. The first version, of 25 December 2026, is [doi.org/10.5281/zenodo.25647053](https://doi.org/10.5281/zenodo.25647053).
 
-This folder lists 405 faint bodies that seem to be out there, and 115 pairs of stars that eclipse each other. About two in five of the bodies are planets of other stars. We saw them in measurements that space agencies and observatories had already put in the open. The search ran in the last week of December 2026, on one laptop.
+This folder lists 406 faint bodies that seem to be out there, and 116 pairs of stars that eclipse each other. About two in five of the bodies are planets of other stars. We saw them in measurements that space agencies and observatories had already put in the open. The search ran in the last week of December 2026, on one laptop.
 
 Every entry is a candidate. Some of them are surely wrong.
 
@@ -12,7 +12,7 @@ Every entry is a candidate. Some of them are surely wrong.
 
 | What | Rows | On no list we could read | On a list as a maybe | Taken by somebody else |
 |---|---:|---:|---:|---:|
-| Planets of other stars | 164 | 49 | 104 | 11 |
+| Planets of other stars | 165 | 50 | 104 | 11 |
 | A planet with two suns | 1 | 1 | 0 | 0 |
 | Failed stars that drift alone (too heavy for a planet, too light to burn like a star) | 67 | 63 | 3 | 1 |
 | Unseen companions that pull a star around, and hidden small stars | 30 | 7 | 22 | 1 |
@@ -21,7 +21,7 @@ Every entry is a candidate. Some of them are surely wrong.
 | Flares made by a passing star with a small companion (lens events) | 4 | 4 | 0 | 0 |
 | Small worlds past Saturn, five of them beyond Neptune | 8 | 6 | 0 | 2 |
 | A pair of suns that something keeps dimming | 1 | 0 | 1 | 0 |
-| **All** | **405** | **252** | **134** | **19** |
+| **All** | **406** | **253** | **134** | **19** |
 
 The strongest ones pass three marks at once. They are on no list we could read, we give them 90% or better, and the skeptic could not kill them. That leaves 190: 17 planets, 132 failed stars, 26 bodies that are either failed stars or the lightest real stars, 10 hidden stars and 5 small worlds. None of the 17 planets is in NASA's Exoplanet Archive, neither among its planets nor among its TESS candidates (copy of 24 December 2026). David Jütte has independently posted two of them since our first version: TIC 279475245 b on 28 December and TIC 180697782 b on 30 December.
 
@@ -33,12 +33,21 @@ Each find goes to a second AI session with one job: kill it. This is where that 
 
 | Result | Rows |
 |---|---:|
-| It could not kill it ("stands") | 359 |
+| It could not kill it ("stands") | 360 |
 | A real doubt is left, if only on one point ("shaken") | 39 |
 | Most likely it is not there ("nearly dead") | 1 |
 | It passed the tests of the session that worked on it, but no second one has tried to kill it | 6 |
 
-The odds in the catalog (column `chance_real`) are judgment, made after the checks. They are not the output of a formula. We kept the failures, too: `data/dead.csv` has 131 things that looked good and then died or could not be shown.
+The odds in the catalog (column `chance_real`) are judgment, made after the checks. They are not the output of a formula. We kept the failures, too: `data/dead.csv` has 135 things that looked good and then died or could not be shown.
+
+## Added later in the afternoon of 31 December 2026 (version 2026-12-31.6)
+
+- **38 of our star pairs belong to other people, and the table now names them.** We had looked for owners by searching GitHub for each star number, and that search doesn't show big tables. So we had missed two large public collections. One is [Eclipses by Appointment](https://github.com/Snowstar38/eclipses-by-appointment) by the GitHub user Snowstar38, with 10,855 eclipsing systems. The other is [Skydex](https://skydex.org), an open ledger with more than 4,000 posts, where minimumnz had nine of our pairs on 11 December. Mikhail Mukhanov ([Zenodo 24876885](https://doi.org/10.5281/zenodo.24876885)) had six of them on 5 December. All of them were public before our table was. Two more pairs are now marked as somebody's maybe.
+- **Three pairs were in our version of 25 December before any list that we could read named them as eclipsing:** TIC 334835218, TIC 339672790 and TIC 446683150. Snowstar38's catalog has had the first two since 26 December, with the same laps, and notes one eclipse of the third.
+- **Planets and failed stars.** We compared every one of our bodies with both collections, by number and by place in the sky. No body on our strongest list has a new owner.
+- **A planet candidate about 1.5 Jupiters wide with a lap of 3.08 days**, TIC 344987101 b, 4,700 light-years away. TESS saw 55 of its dips and Gaia passed by during six, and both see the same depth. A small star of the same width isn't excluded, so the odds are 75%.
+- **One more pair of stars that eclipse each other**, TIC 303532845 (3.17 days): a star of about 0.24 Suns circles a brighter one.
+- Three more signals that our search saw belong to others (`data/taken.csv`), and four were false alarms (`data/dead.csv`).
 
 ## Added in the afternoon of 31 December 2026 (version 2026-12-31.5)
 
@@ -79,7 +88,7 @@ The odds in the catalog (column `chance_real`) are judgment, made after the chec
 ## What changed on 31 December 2026
 
 - **The open checks are done.** 30 rows of the first version had no second check, and many others had a doubt left. More than 20 sessions worked on them for one night. The strongest list went from 106 to 125.
-- **New: 74 pairs of stars that eclipse each other**, in `data/star_pairs.csv`. For 43 of them we could read no list that has the eclipses. For 14 more the lap stands in ESA's orbit table and the eclipses are new, and 7 were listed as possible pairs without a lap. The rest belong to others, who are named there. Most of these pairs eclipse only once in two months or more. 12 of them show both kinds of eclipse. We also looked for a planet's dip in the light of 76 such stars and found none.
+- **New: 74 pairs of stars that eclipse each other**, in `data/star_pairs.csv`. For 43 of them we could read no list that has the eclipses. For 14 more the lap stands in ESA's orbit table and the eclipses are new, and 7 were listed as possible pairs without a lap. The rest belong to others, who are named there (38 more had to go to others that afternoon, see above). Most of these pairs eclipse only once in two months or more. 12 of them show both kinds of eclipse. We also looked for a planet's dip in the light of 76 such stars and found none.
 - **New: a planet seen by its gravity**, in light that the OGLE team recorded in May 2004 (OGLE3-ULENS-2828). We give it 85%.
 - **Gone:** small worlds 10 and 1084, HD 84862 b and the red dwarf of HD 15524 turned out to be on somebody's list. The two waves of HD 156985 are dead: the star's own spin makes the bigger one.
 - **Corrected:** TIC 219489513, the planet with two suns, has twelve possible years. We had said six. A dip on the nights of early January is unlikely (1 to 4%), and a missing one says nothing.
@@ -97,7 +106,7 @@ The odds in the catalog (column `chance_real`) are judgment, made after the chec
 | **TIC 279475245 b** | 1,171 | about 2 Jupiters every 508 days, on a path as stretched as a comet's | 97% | on no list when we published it. David Jütte has posted it since, with the same year |
 | **TIC 219489513** | 1,480 | 0.79 Jupiters wide, around two suns at once. Its year is still open, because twelve lengths between 58 and 381 days fit. The path swings, so it may not cross either star again for years | 90% | on no list we could read |
 | **TIC 28678514**, a third star | 2,050 | about 1.24 Suns, once around in 169 days. It makes the eclipses of a pair come early and late. Two public lists had tested the pair for it and left it out | 99% | on no list we could read |
-| **TIC 334835218**, a pair of stars | 431 | two red dwarfs, 10 to 16 million years old, that eclipse each other every 86.26 days. Next eclipse: 9 March 2027, 10:22 UTC | 99% | on no list of eclipsing pairs we could read |
+| **TIC 334835218**, a pair of stars | 431 | two red dwarfs, 10 to 16 million years old, that eclipse each other every 86.26 days. Next eclipse: 9 March 2027, 10:22 UTC | 99% | on no list when we published it on 25 December 2026. The GitHub user Snowstar38 has listed it since, with the same lap |
 
 "Every 62 days" is one trip around the star, the planet's year. Weights that say "at least" come from star speeds alone. Those can't tell how the path is tilted.
 
@@ -106,12 +115,12 @@ The odds in the catalog (column `chance_real`) are judgment, made after the chec
 | File | What it holds |
 |---|---|
 | `data/finds.csv`, `data/finds.json` | the catalog, one row per body, the same rows in both |
-| `data/star_pairs.csv` | 115 pairs of stars that eclipse each other, and who had which one first |
+| `data/star_pairs.csv` | 116 pairs of stars that eclipse each other, and who had which one first |
 | `data/COLUMNS.md` | what every column means |
 | `data/counts.json` | the totals by kind, list and verdict, made from the catalog |
 | `data/dead.csv` | what looked good and died, what killed it, and who checked |
 | `data/clock_notes.csv` | four candidates of NASA's list whose listed lap has run off by a day or more. Not finds of ours, and not counted |
-| `data/taken.csv` | what turned out to belong to somebody else, wholly or in part: 495 entries with name, date and link |
+| `data/taken.csv` | what turned out to belong to somebody else, wholly or in part: 498 entries with name, date and link |
 | `data/gaia460_vetted.csv` | our verdict on 460 stars that ESA listed in December 2026: 94 pass every planet test |
 | `data/gaia460_COLUMNS.md` | the guide to that file |
 | `data/clashes.md` | where our own notes disagree, and which number we used |
@@ -175,7 +184,7 @@ Many of these bodies were on somebody's list before we looked. `data/taken.csv` 
 - **Marc Faschian** ([arXiv 2612.26493](https://arxiv.org/abs/2612.26493)) had the planet of TIC 20821913.
 - **Zesen Huang and the OpenRSI Astronomy team** ([list](https://huggingface.co/datasets/huangzs/decam-tno-candidates)) had our small worlds 10 and 1084 in late November and early December 2026. **F. M. Giorgi** ([Zenodo 25157200](https://zenodo.org/records/25157200)) and **Josh Ludan** ([skydex.org](https://skydex.org/decam-tno-t5b210)) had number 10, too.
 - **Kareem El-Badry and colleagues** (OpenOrbit, [arXiv 2612.30798](https://arxiv.org/abs/2612.30798)) and **Fabo Feng** had HD 84862 b. The volunteers of **Planet Hunters TESS** saw both dips of HD 15524 in early 2023 and named a small star as the likely cause ([talk](https://www.zooniverse.org/projects/nora-dot-eisner/planet-hunters-tess/talk/2112/2750165)).
-- **Kapsoulis** ([Zenodo 25305275](https://zenodo.org/records/25305275)), **Dmitriev** ([Zenodo 25327349](https://zenodo.org/records/25327349)) and others had nine of our star pairs. The column `list_status` of `data/star_pairs.csv` names them. The project T16 has TIC 339672790 in a table ([Zenodo 25770306](https://zenodo.org/records/25770306)). **L. IJspeert and colleagues** (2024) had listed seven as possible pairs.
+- **Kapsoulis** ([Zenodo 25305275](https://zenodo.org/records/25305275)), **Dmitriev** ([Zenodo 25327349](https://zenodo.org/records/25327349)) and others had nine of our star pairs. **Snowstar38** ([Eclipses by Appointment](https://github.com/Snowstar38/eclipses-by-appointment)), **minimumnz** ([skydex.org](https://skydex.org/gaia-dr4-astrometric-eclipses)), **Mikhail Mukhanov** ([Zenodo 24876885](https://doi.org/10.5281/zenodo.24876885)), **Théo Chopard-Vilhem** ([Zenodo 23986126](https://doi.org/10.5281/zenodo.23986126)), **Tekulapally** ([Zenodo 25226268](https://doi.org/10.5281/zenodo.25226268)), **Jack Wallner** ([skydex.org](https://skydex.org/gaia-dr3-long-period-orbit-eclipses)), **J. West-Roberts** and **Mitch Coolican** ([skydex.org](https://skydex.org/gaia-dr4-eight-eccentric-eclipsers)) had 38 more. The column `list_status` of `data/star_pairs.csv` names them. The project T16 has TIC 339672790 in a table ([Zenodo 25770306](https://zenodo.org/records/25770306)). **L. IJspeert and colleagues** (2024) had listed seven as possible pairs.
 - The Hugging Face user **phanerozoic** ([orbitlight](https://huggingface.co/datasets/phanerozoic/orbitlight)) weighed TOI-347 b, TOI-853 b and TOI-3185 b in October 2026, before us. **Tian, Zhu, Wang and others** ([arXiv 2612.46212](https://arxiv.org/abs/2612.46212)) have weighed the outer planet of TOI-4647 since our first version.
 - **G. Cerati** (OrbitSift, [arXiv 2611.14330](https://arxiv.org/abs/2611.14330)) had nine of our small worlds.
 - **The DAWN JWST Archive** ([Zenodo 15472354](https://doi.org/10.5281/zenodo.15472354)) had already marked one of our five Webb objects as a failed star.
@@ -204,7 +213,7 @@ Many of these bodies were on somebody's list before we looked. `data/taken.csv` 
 - **A program that stood still.** The ranges for 24 star weights came from a random walk that never moved. We noticed it hours later and ran it again.
 - **A forecast that wasn't one.** We nearly wrote that the newest dip of TIC 158382568 b had come on a date we foretold. Then we saw that one of our own searches had already read that light. So we made a new clock from the four oldest dips alone and tried it on the five later ones. It held.
 - **An old copy of a list.** We called 14 planets "on no list" and then found a newer copy. Eight of the 14 were on it.
-- **Lists in small places.** Many people keep their finds in a small project on GitHub or in a file on Zenodo. We searched those by star number on the last evening, and 21 rows had to leave "on no list".
+- **Lists in small places.** Many people keep their finds in a small project on GitHub or in a file on Zenodo. We searched those by star number on the last evening, and 21 rows had to leave "on no list". A search by number doesn't show big tables, though. Two collections with thousands of stars stayed hidden from us until the afternoon of 31 December, and 38 star pairs had to leave as well.
 
 ## What we could not check
 
