@@ -6,25 +6,25 @@ authors:
   - family-names: "Roske"
     given-names: "Edward"
     orcid: "https://orcid.org/0009-0002-2502-356X"
-version: "2026-12-25"
-date-released: "2026-12-25"
-doi: 10.5281/zenodo.25647053
+version: "2026-12-31"
+date-released: "2026-12-31"
+doi: 10.5281/zenodo.25647052
 repository-code: "https://github.com/ERoske/planet-brown-dwarf-candidates"
 license:
   - CC-BY-4.0
   - MIT
 abstract: >-
-  A catalog of 288 faint bodies that seem to be out there: 131 candidate planets of other stars, 95 failed stars
-  (brown dwarfs), 64 of them alone and 31 in wide pairs, and 62 other bodies (companions of stars, hidden stars,
-  lens events, small worlds past Saturn, one planet with two suns, and one pair of stars that something keeps
-  dimming). They were found in measurements that space agencies and observatories had already made public, among
-  them TESS, Gaia, SPHEREx, WISE, Euclid, Webb, HARPS and KMTNet. 161 of them are on no list we could read, 115
-  are on somebody's list as a maybe, and 12 belong to somebody else. 30 have not been through a second check
-  yet. The record also holds 98 things that looked good and died, 450 entries with credit to others, the methods
-  and the programs. Every entry is a candidate. No astronomer has reviewed any of it, and nothing was tested
-  with a new measurement. Edward Roske directed the work and is responsible for the findings. AI use: Claude
-  (model Claude Opus 5.6), an AI made by Anthropic, did much of the finding and verification, and wrote the
-  programs and the text.
+  A catalog of 287 faint bodies that seem to be out there: 129 candidate planets of other stars, 65 failed stars
+  (brown dwarfs) that drift alone, 43 wide pairs, and 50 other bodies (companions of stars, hidden stars, lens events,
+  small worlds past Saturn, one planet with two suns, and one pair of stars that something keeps dimming), with a
+  table of 74 pairs of stars that eclipse each other. They were found in measurements that space agencies and
+  observatories had already made public, among them TESS, Gaia, SPHEREx, WISE, Euclid, Webb, HARPS, OGLE and KMTNet.
+  154 of the bodies are on no list we could read, 117 are on somebody's list as a maybe, and 16 belong to somebody
+  else. 125 are on no list, have odds of 90% or better and survived a second check. The record also holds 100 things
+  that looked good and died, 454 entries with credit to others, the methods and the programs. Every entry is a
+  candidate. No astronomer has reviewed any of it, and nothing was tested with a new measurement. Edward Roske
+  directed the work and is responsible for the findings. AI use: Claude (model Claude Opus 5.6), an AI made by
+  Anthropic, did much of the finding and verification, and wrote the programs and the text.
 keywords:
   - "exoplanets"
   - "brown dwarfs"

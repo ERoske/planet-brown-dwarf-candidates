@@ -2,9 +2,9 @@
 
 **This is a list of things in open telescope data that may be planets of other stars, failed stars and other faint bodies. Edward Roske directed the work, is responsible for the findings, and used Claude, an AI, to do much of the finding and verification. No astronomer has checked it. If you think that something here is wrong, or that it is yours, please [open an issue](../../issues) on GitHub.**
 
-Version 2026-12-25. Permanent copy and citation number: [doi.org/10.5281/zenodo.25647053](https://doi.org/10.5281/zenodo.25647053) ([newest version](https://doi.org/10.5281/zenodo.25647052)).
+Version 2026-12-31. Permanent copy and citation number: [doi.org/10.5281/zenodo.25647052](https://doi.org/10.5281/zenodo.25647052) always leads to the newest version. The first version, of 25 December 2026, is [doi.org/10.5281/zenodo.25647053](https://doi.org/10.5281/zenodo.25647053).
 
-This folder lists 288 faint bodies that seem to be out there. Nearly half are planets of other stars. We saw them in measurements that space agencies and observatories had already put in the open. The search ran for two days in December 2026, on one laptop.
+This folder lists 287 faint bodies that seem to be out there, and 74 pairs of stars that eclipse each other. Nearly half of the bodies are planets of other stars. We saw them in measurements that space agencies and observatories had already put in the open. The search ran in the last week of December 2026, on one laptop.
 
 Every entry is a candidate. Some of them are surely wrong.
 
@@ -12,18 +12,18 @@ Every entry is a candidate. Some of them are surely wrong.
 
 | What | Rows | On no list we could read | On a list as a maybe | Taken by somebody else |
 |---|---:|---:|---:|---:|
-| Planets of other stars | 131 | 36 | 88 | 7 |
+| Planets of other stars | 129 | 33 | 88 | 8 |
 | A planet with two suns | 1 | 1 | 0 | 0 |
-| Failed stars that drift alone (too heavy for a planet, too light to burn like a star) | 64 | 61 | 2 | 1 |
-| Unseen companions that pull a star around, and hidden small stars | 31 | 10 | 21 | 0 |
+| Failed stars that drift alone (too heavy for a planet, too light to burn like a star) | 65 | 61 | 3 | 1 |
+| Unseen companions that pull a star around, and hidden small stars | 30 | 7 | 22 | 1 |
 | Wide pairs: two bodies far apart that travel together | 43 | 41 | 2 | 0 |
 | Hidden third stars beside a pair that eclipses | 10 | 5 | 1 | 4 |
-| Flares made by a passing star with a small companion (lens events) | 3 | 3 | 0 | 0 |
-| Small worlds past Saturn, three of them beyond Neptune | 4 | 4 | 0 | 0 |
+| Flares made by a passing star with a small companion (lens events) | 4 | 4 | 0 | 0 |
+| Small worlds past Saturn, three of them beyond Neptune | 4 | 2 | 0 | 2 |
 | A pair of suns that something keeps dimming | 1 | 0 | 1 | 0 |
-| **All** | **288** | **161** | **115** | **12** |
+| **All** | **287** | **154** | **117** | **16** |
 
-The strongest ones pass three marks at once. They are on no list we could read, we give them 90% or better, and the skeptic could not kill them. That leaves 10 planets, 87 failed stars (31 of them partners in wide pairs), 6 hidden stars and 3 small worlds. None of the 10 planets is in NASA's Exoplanet Archive, neither among its planets nor among its TESS candidates (copy of 24 December 2026). For one of the 10 planets, HD 100622 b, we give only 40% that nobody has it on a list.
+The strongest ones pass three marks at once. They are on no list we could read, we give them 90% or better, and the skeptic could not kill them. That leaves 125: 16 planets, 98 failed stars, 10 hidden stars and 1 small world. None of the 16 planets is in NASA's Exoplanet Archive, neither among its planets nor among its TESS candidates (copy of 24 December 2026). David Jütte has independently posted two of them since our first version: TIC 279475245 b on 28 December and TIC 180697782 b on 30 December.
 
 One of the maybes, TOI-987 b, is on NASA's list as a false alarm. We think that it is a planet, and say why in the catalog.
 
@@ -33,13 +33,20 @@ Each find goes to a second AI session with one job: kill it. This is where that 
 
 | Result | Rows |
 |---|---:|
-| It could not kill it ("stands") | 198 |
-| A real doubt is left, if only on one point ("shaken") | 53 |
+| It could not kill it ("stands") | 243 |
+| A real doubt is left, if only on one point ("shaken") | 37 |
 | Most likely it is not there ("nearly dead") | 1 |
 | It passed the tests of the session that worked on it, but no second one has tried to kill it | 6 |
-| No second session has finished a check of it | 30 |
 
-The odds in the catalog (column `chance_real`) are judgment, made after the checks. They are not the output of a formula. We kept the failures, too: `data/dead.csv` has 98 things that looked good and then died or could not be shown.
+The odds in the catalog (column `chance_real`) are judgment, made after the checks. They are not the output of a formula. We kept the failures, too: `data/dead.csv` has 100 things that looked good and then died or could not be shown.
+
+## What changed on 31 December 2026
+
+- **The open checks are done.** 30 rows of the first version had no second check, and many others had a doubt left. More than 20 sessions worked on them for one night. The strongest list went from 106 to 125.
+- **New: 74 pairs of stars that eclipse each other**, in `data/star_pairs.csv`. For 43 of them we could read no list that has the eclipses. For 14 more the lap stands in ESA's orbit table and the eclipses are new, and 7 were listed as possible pairs without a lap. The rest belong to others, who are named there. Most of these pairs eclipse only once in two months or more. 12 of them show both kinds of eclipse. We also looked for a planet's dip in the light of 76 such stars and found none.
+- **New: a planet seen by its gravity**, in light that the OGLE team recorded in May 2004 (OGLE3-ULENS-2828). We give it 85%.
+- **Gone:** small worlds 10 and 1084, HD 84862 b and the red dwarf of HD 15524 turned out to be on somebody's list. The two waves of HD 156985 are dead: the star's own spin makes the bigger one.
+- **Corrected:** TIC 219489513, the planet with two suns, has twelve possible years. We had said six. A dip on the nights of early January is unlikely (1 to 4%), and a missing one says nothing.
 
 ## Ten to look at before the others
 
@@ -51,10 +58,10 @@ The odds in the catalog (column `chance_real`) are judgment, made after the chec
 | **TIC 100504488**, two planets | 596 | 0.685 Jupiters every 61.9 days, and 25 Earths every 25.9 days. Dips, speeds and timing agree | 98% each | somebody's maybe: three dips, no year; the years and weights are new |
 | **CWISE J0232-3616** | 165 | a failed star, type T2. Two space telescopes split its light and see water and methane | 99% | on no list we could read |
 | **L 273-106 b** | 33.4 | at least 6.1 Earths every 4.13 days, around a small red star | 96% | on no list we could read |
-| **TIC 279475245 b** | 1,171 | about 2 Jupiters every 508 days, on a path as stretched as a comet's | 97% | on no list we could read |
-| **TIC 219489513** | 1,480 | 0.79 Jupiters wide, around two suns at once. Its year is still open, because six lengths fit. The next crossings are due from 6 January 2027 on | 90% | on no list we could read |
+| **TIC 279475245 b** | 1,171 | about 2 Jupiters every 508 days, on a path as stretched as a comet's | 97% | on no list when we published it. David Jütte has posted it since, with the same year |
+| **TIC 219489513** | 1,480 | 0.79 Jupiters wide, around two suns at once. Its year is still open, because twelve lengths between 58 and 381 days fit. The path swings, so it may not cross either star again for years | 90% | on no list we could read |
 | **TIC 28678514**, a third star | 2,050 | about 1.24 Suns, once around in 169 days. It makes the eclipses of a pair come early and late. Two public lists had tested the pair for it and left it out | 99% | on no list we could read |
-| **Small world 1084** |  | about 158 km wide, beyond Neptune, on a stretched path. It has no official name | 99% | on no list we could read |
+| **TIC 334835218**, a pair of stars | 431 | two red dwarfs, 10 to 16 million years old, that eclipse each other every 86.26 days. Next eclipse: 9 March 2027, 10:22 UTC | 99% | on no list of eclipsing pairs we could read |
 
 "Every 62 days" is one trip around the star, the planet's year. Weights that say "at least" come from star speeds alone. Those can't tell how the path is tilted.
 
@@ -63,11 +70,12 @@ The odds in the catalog (column `chance_real`) are judgment, made after the chec
 | File | What it holds |
 |---|---|
 | `data/finds.csv`, `data/finds.json` | the catalog, one row per body, the same rows in both |
+| `data/star_pairs.csv` | 74 pairs of stars that eclipse each other, most of them with long laps, and who had which one first |
 | `data/COLUMNS.md` | what every column means |
 | `data/counts.json` | the totals by kind, list and verdict, made from the catalog |
 | `data/dead.csv` | what looked good and died, what killed it, and who checked |
 | `data/clock_notes.csv` | four candidates of NASA's list whose listed lap has run off by a day or more. Not finds of ours, and not counted |
-| `data/taken.csv` | what turned out to belong to somebody else, wholly or in part: 450 entries with name, date and link |
+| `data/taken.csv` | what turned out to belong to somebody else, wholly or in part: 454 entries with name, date and link |
 | `data/gaia460_vetted.csv` | our verdict on 460 stars that ESA listed in December 2026: 94 pass every planet test |
 | `data/gaia460_COLUMNS.md` | the guide to that file |
 | `data/clashes.md` | where our own notes disagree, and which number we used |
@@ -129,6 +137,10 @@ Many of these bodies were on somebody's list before we looked. `data/taken.csv` 
 - The GitHub user **phillippro** ([Gaia-DR4](https://github.com/phillippro/Gaia-DR4/tree/HEAD/brown-dwarfs/moons)) had the faint star 2MASS J07492391-3548271 B in a list of 132 very cool dwarfs, and had looked for moons around it, a few hours before we noticed it.
 - **Lammers and Winn** ([arXiv 2612.37695](https://arxiv.org/abs/2612.37695), 22 December 2026) looked for partners of pulsating stars in the same way that we did, on 52 stars that ESA lists with an orbit. None of our three is among them.
 - **Marc Faschian** ([arXiv 2612.26493](https://arxiv.org/abs/2612.26493)) had the planet of TIC 20821913.
+- **Zesen Huang and the OpenRSI Astronomy team** ([list](https://huggingface.co/datasets/huangzs/decam-tno-candidates)) had our small worlds 10 and 1084 in late November and early December 2026. **F. M. Giorgi** ([Zenodo 25157200](https://zenodo.org/records/25157200)) and **Josh Ludan** ([skydex.org](https://skydex.org/decam-tno-t5b210)) had number 10, too.
+- **Kareem El-Badry and colleagues** (OpenOrbit, [arXiv 2612.30798](https://arxiv.org/abs/2612.30798)) and **Fabo Feng** had HD 84862 b. The volunteers of **Planet Hunters TESS** saw both dips of HD 15524 in early 2023 and named a small star as the likely cause ([talk](https://www.zooniverse.org/projects/nora-dot-eisner/planet-hunters-tess/talk/2112/2750165)).
+- **Kapsoulis** ([Zenodo 25305275](https://zenodo.org/records/25305275)), **Dmitriev** ([Zenodo 25327349](https://zenodo.org/records/25327349)) and others had nine of our star pairs. The column `list_status` of `data/star_pairs.csv` names them. The project T16 has TIC 339672790 in a table ([Zenodo 25770306](https://zenodo.org/records/25770306)). **L. IJspeert and colleagues** (2024) had listed seven as possible pairs.
+- The Hugging Face user **phanerozoic** ([orbitlight](https://huggingface.co/datasets/phanerozoic/orbitlight)) weighed TOI-347 b, TOI-853 b and TOI-3185 b in October 2026, before us. **Tian, Zhu, Wang and others** ([arXiv 2612.46212](https://arxiv.org/abs/2612.46212)) have weighed the outer planet of TOI-4647 since our first version.
 - **G. Cerati** (OrbitSift, [arXiv 2611.14330](https://arxiv.org/abs/2611.14330)) had nine of our small worlds.
 - **The DAWN JWST Archive** ([Zenodo 15472354](https://doi.org/10.5281/zenodo.15472354)) had already marked one of our five Webb objects as a failed star.
 - **Bram Venemans and colleagues** hunt quasars ([arXiv 1502.01927](https://arxiv.org/abs/1502.01927)). Telescope runs that their paper names photographed seven of our cold failed stars in 2014, and another program did the same with one more in 2015. A team whose name we could not find took a spectrum of WISEA J1528-0914 with the Very Large Telescope in June 2018.

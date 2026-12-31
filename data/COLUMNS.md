@@ -29,6 +29,8 @@ An empty cell means that we do not know, or that the number would be a guess.
 | picture | File name in `figures/`. |
 | source | Where in our working notes the numbers come from. Those folders and the diary are not part of this release. |
 
+`star_pairs.csv` lists pairs of stars that eclipse each other. `lap_from` says whether the lap comes from the eclipses or from ESA's orbit. `dip_middles_btjd` and `other_eclipse_btjd` are the middles of the two kinds of eclipse (add 2,457,000 for a Barycentric Julian Date), `dip_percent` and `other_eclipse_percent` their depths. `list_status` says who has the pair already. The other columns mean the same as in `finds.csv`.
+
 `dead.csv` lists what looked good and died: the name, what we thought, what killed it, who checked, and how it ended.
 
 `taken.csv` lists what turned out to belong to somebody else, wholly or in part: the name, what it is, the person, the date, a link, and what is left of ours.
