@@ -1,13 +1,13 @@
 {
- "finds": 409,
+ "finds": 414,
  "all": {
-  "all": 409,
-  "on no list we could read": 256,
+  "all": 414,
+  "on no list we could read": 261,
   "somebody's maybe": 117,
   "NASA maybe, weight is new": 16,
   "NASA's list marks it a false alarm": 1,
   "taken": 19,
-  "stands": 363,
+  "stands": 368,
   "shaken": 39,
   "nearly dead": 1,
   "passed our tests, no skeptic": 6,
@@ -103,13 +103,13 @@
    "not yet checked": 0
   },
   "planet": {
-   "all": 168,
-   "on no list we could read": 53,
+   "all": 173,
+   "on no list we could read": 58,
    "somebody's maybe": 87,
    "NASA maybe, weight is new": 16,
    "NASA's list marks it a false alarm": 1,
    "taken": 11,
-   "stands": 139,
+   "stands": 144,
    "shaken": 23,
    "nearly dead": 1,
    "passed our tests, no skeptic": 5,
@@ -196,13 +196,13 @@
    "not yet checked": 0
   },
   "planet": {
-   "all": 168,
-   "on no list we could read": 53,
+   "all": 173,
+   "on no list we could read": 58,
    "somebody's maybe": 87,
    "NASA maybe, weight is new": 16,
    "NASA's list marks it a false alarm": 1,
    "taken": 11,
-   "stands": 139,
+   "stands": 144,
    "shaken": 23,
    "nearly dead": 1,
    "passed our tests, no skeptic": 5,
@@ -261,8 +261,8 @@
    "not yet checked": 0
   }
  },
- "dead": 151,
- "taken_entries": 507,
+ "dead": 160,
+ "taken_entries": 531,
  "gaia460_stars": 460,
  "gaia460_pass": 94
 }
