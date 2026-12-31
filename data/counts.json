@@ -1,22 +1,22 @@
 {
- "finds": 287,
+ "finds": 293,
  "all": {
-  "all": 287,
-  "on no list we could read": 154,
-  "somebody's maybe": 102,
+  "all": 293,
+  "on no list we could read": 156,
+  "somebody's maybe": 106,
   "NASA maybe, weight is new": 14,
   "NASA's list marks it a false alarm": 1,
   "taken": 16,
-  "stands": 243,
+  "stands": 249,
   "shaken": 37,
   "nearly dead": 1,
   "passed our tests, no skeptic": 6,
   "not yet checked": 0
  },
  "strongest": {
-  "all": 125,
+  "all": 126,
   "planets": 16,
-  "failed stars": 98,
+  "failed stars": 99,
   "planets or failed stars": 0,
   "hidden stars": 10,
   "small worlds": 1,
@@ -37,13 +37,13 @@
    "not yet checked": 0
   },
   "failed star": {
-   "all": 96,
-   "on no list we could read": 90,
+   "all": 97,
+   "on no list we could read": 91,
    "somebody's maybe": 5,
    "NASA maybe, weight is new": 0,
    "NASA's list marks it a false alarm": 0,
    "taken": 1,
-   "stands": 95,
+   "stands": 96,
    "shaken": 1,
    "nearly dead": 0,
    "passed our tests, no skeptic": 0,
@@ -102,13 +102,13 @@
    "not yet checked": 0
   },
   "planet": {
-   "all": 129,
-   "on no list we could read": 33,
-   "somebody's maybe": 73,
+   "all": 134,
+   "on no list we could read": 34,
+   "somebody's maybe": 77,
    "NASA maybe, weight is new": 14,
    "NASA's list marks it a false alarm": 1,
    "taken": 8,
-   "stands": 100,
+   "stands": 105,
    "shaken": 23,
    "nearly dead": 1,
    "passed our tests, no skeptic": 5,
@@ -143,13 +143,13 @@
  },
  "by_group_in_readme": {
   "failed star": {
-   "all": 65,
-   "on no list we could read": 61,
+   "all": 66,
+   "on no list we could read": 62,
    "somebody's maybe": 3,
    "NASA maybe, weight is new": 0,
    "NASA's list marks it a false alarm": 0,
    "taken": 1,
-   "stands": 64,
+   "stands": 65,
    "shaken": 1,
    "nearly dead": 0,
    "passed our tests, no skeptic": 0,
@@ -195,13 +195,13 @@
    "not yet checked": 0
   },
   "planet": {
-   "all": 129,
-   "on no list we could read": 33,
-   "somebody's maybe": 73,
+   "all": 134,
+   "on no list we could read": 34,
+   "somebody's maybe": 77,
    "NASA maybe, weight is new": 14,
    "NASA's list marks it a false alarm": 1,
    "taken": 8,
-   "stands": 100,
+   "stands": 105,
    "shaken": 23,
    "nearly dead": 1,
    "passed our tests, no skeptic": 5,
@@ -261,7 +261,7 @@
   }
  },
  "dead": 100,
- "taken_entries": 454,
+ "taken_entries": 461,
  "gaia460_stars": 460,
  "gaia460_pass": 94
 }
