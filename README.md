@@ -4,7 +4,7 @@
 
 Version 2026-12-31.2. Permanent copy and citation number: [doi.org/10.5281/zenodo.25647052](https://doi.org/10.5281/zenodo.25647052) always leads to the newest version. The first version, of 25 December 2026, is [doi.org/10.5281/zenodo.25647053](https://doi.org/10.5281/zenodo.25647053).
 
-This folder lists 293 faint bodies that seem to be out there, and 74 pairs of stars that eclipse each other. Nearly half of the bodies are planets of other stars. We saw them in measurements that space agencies and observatories had already put in the open. The search ran in the last week of December 2026, on one laptop.
+This folder lists 314 faint bodies that seem to be out there, and 74 pairs of stars that eclipse each other. Nearly half of the bodies are planets of other stars. We saw them in measurements that space agencies and observatories had already put in the open. The search ran in the last week of December 2026, on one laptop.
 
 Every entry is a candidate. Some of them are surely wrong.
 
@@ -12,18 +12,18 @@ Every entry is a candidate. Some of them are surely wrong.
 
 | What | Rows | On no list we could read | On a list as a maybe | Taken by somebody else |
 |---|---:|---:|---:|---:|
-| Planets of other stars | 134 | 34 | 92 | 8 |
+| Planets of other stars | 152 | 47 | 97 | 8 |
 | A planet with two suns | 1 | 1 | 0 | 0 |
-| Failed stars that drift alone (too heavy for a planet, too light to burn like a star) | 66 | 62 | 3 | 1 |
+| Failed stars that drift alone (too heavy for a planet, too light to burn like a star) | 67 | 63 | 3 | 1 |
 | Unseen companions that pull a star around, and hidden small stars | 30 | 7 | 22 | 1 |
 | Wide pairs: two bodies far apart that travel together | 43 | 41 | 2 | 0 |
 | Hidden third stars beside a pair that eclipses | 10 | 5 | 1 | 4 |
 | Flares made by a passing star with a small companion (lens events) | 4 | 4 | 0 | 0 |
-| Small worlds past Saturn, three of them beyond Neptune | 4 | 2 | 0 | 2 |
+| Small worlds past Saturn, five of them beyond Neptune | 6 | 4 | 0 | 2 |
 | A pair of suns that something keeps dimming | 1 | 0 | 1 | 0 |
-| **All** | **293** | **156** | **121** | **16** |
+| **All** | **314** | **172** | **126** | **16** |
 
-The strongest ones pass three marks at once. They are on no list we could read, we give them 90% or better, and the skeptic could not kill them. That leaves 126: 16 planets, 99 failed stars, 10 hidden stars and 1 small world. None of the 16 planets is in NASA's Exoplanet Archive, neither among its planets nor among its TESS candidates (copy of 24 December 2026). David Jütte has independently posted two of them since our first version: TIC 279475245 b on 28 December and TIC 180697782 b on 30 December.
+The strongest ones pass three marks at once. They are on no list we could read, we give them 90% or better, and the skeptic could not kill them. That leaves 129: 16 planets, 100 failed stars, 10 hidden stars and 3 small worlds. None of the 16 planets is in NASA's Exoplanet Archive, neither among its planets nor among its TESS candidates (copy of 24 December 2026). David Jütte has independently posted two of them since our first version: TIC 279475245 b on 28 December and TIC 180697782 b on 30 December.
 
 One of the maybes, TOI-987 b, is on NASA's list as a false alarm. We think that it is a planet, and say why in the catalog.
 
@@ -33,7 +33,7 @@ Each find goes to a second AI session with one job: kill it. This is where that 
 
 | Result | Rows |
 |---|---:|
-| It could not kill it ("stands") | 249 |
+| It could not kill it ("stands") | 270 |
 | A real doubt is left, if only on one point ("shaken") | 37 |
 | Most likely it is not there ("nearly dead") | 1 |
 | It passed the tests of the session that worked on it, but no second one has tried to kill it | 6 |
@@ -42,10 +42,12 @@ The odds in the catalog (column `chance_real`) are judgment, made after the chec
 
 ## Added later on 31 December 2026 (version 2026-12-31.2)
 
-- **Four planets with a year.** TIC 318013179.01 (163.63 days, 1.8 times as heavy as Jupiter) and TIC 455238504.01 (33.876 days, 1.5 times) were known to the WINE team by a single dip. TIC 251057075 b (25.989 days) and TIC 136888285 b (27.778 days) got their year from new TESS pictures.
+- **15 candidate planets the size of Jupiter, seen by two telescopes.** We searched 2.8 million star records of ESA's Gaia DR4 for repeating dips, on the graphics card of the same laptop, and looked for the same dips in NASA's TESS pictures. A skeptic then sorted out the pairs of stars. The 15 that are left have laps of 1.2 to 5.4 days and odds of 55 to 88%. Nobody has weighed them, and a small star of the same width would look alike. Two of them stand on a list of eclipsing pairs (V. Kostov and colleagues, 2025).
+- **Seven more came out of the same search and belong to others**, who posted them before us: Didh, Kirils, Jason Peyton, Justin Jinsik Kim. `data/taken.csv` has the links.
+- **Seven planets that were on somebody's list and now have a year or a ceiling for the weight.** TIC 318013179.01 (163.63 days, 1.8 times as heavy as Jupiter) and TIC 455238504.01 (33.876 days, 1.5 times) were known to the WINE team by a single dip. TIC 251057075 b (25.989 days) and TIC 136888285 b (27.778 days) got their year from new TESS pictures. TOI-2832.01, TOI-7743.01 and HATS699-050 b got a ceiling.
+- **Two worlds beyond Neptune**, F16 and F13, about 230 and 90 kilometers wide, seen over nine and eight years.
 - **A failed star that drifts alone** next to the bright star 6 Sextantis on the sky: CWISE J095116.50-041335.1, type T2 to T4.
-- **A dot of about 11 Jupiters** that moves with a young red dwarf 269 light-years away (Gaia DR3 5844883348015456640). We give it 88%.
-- **Credit:** a search of 2.8 million star records on a graphics card found seven planets blind that others had posted before us. `data/taken.csv` names them: Didh, Kirils, Jason Peyton, Justin Jinsik Kim, and V. Kostov and colleagues.
+- **Two bodies at the planet line in young groups:** a dot of about 11 Jupiters that moves with a red dwarf 269 light-years away (Gaia DR3 5844883348015456640, 88%), and 2MASS J12001178-7812326, a member of the group around epsilon Chamaeleontis with about 12.
 
 ## What changed on 31 December 2026
 
