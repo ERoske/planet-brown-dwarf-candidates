@@ -4,7 +4,7 @@
 
 Version 2026-12-31.2. Permanent copy and citation number: [doi.org/10.5281/zenodo.25647052](https://doi.org/10.5281/zenodo.25647052) always leads to the newest version. The first version, of 25 December 2026, is [doi.org/10.5281/zenodo.25647053](https://doi.org/10.5281/zenodo.25647053).
 
-This folder lists 374 faint bodies that seem to be out there, and 74 pairs of stars that eclipse each other. Nearly half of the bodies are planets of other stars. We saw them in measurements that space agencies and observatories had already put in the open. The search ran in the last week of December 2026, on one laptop.
+This folder lists 385 faint bodies that seem to be out there, and 112 pairs of stars that eclipse each other. Nearly half of the bodies are planets of other stars. We saw them in measurements that space agencies and observatories had already put in the open. The search ran in the last week of December 2026, on one laptop.
 
 Every entry is a candidate. Some of them are surely wrong.
 
@@ -12,18 +12,18 @@ Every entry is a candidate. Some of them are surely wrong.
 
 | What | Rows | On no list we could read | On a list as a maybe | Taken by somebody else |
 |---|---:|---:|---:|---:|
-| Planets of other stars | 152 | 47 | 97 | 8 |
+| Planets of other stars | 161 | 49 | 104 | 8 |
 | A planet with two suns | 1 | 1 | 0 | 0 |
 | Failed stars that drift alone (too heavy for a planet, too light to burn like a star) | 67 | 63 | 3 | 1 |
 | Unseen companions that pull a star around, and hidden small stars | 30 | 7 | 22 | 1 |
-| Wide pairs: two bodies far apart that travel together | 103 | 101 | 2 | 0 |
+| Wide pairs: two bodies far apart that travel together | 103 | 100 | 3 | 0 |
 | Hidden third stars beside a pair that eclipses | 10 | 5 | 1 | 4 |
 | Flares made by a passing star with a small companion (lens events) | 4 | 4 | 0 | 0 |
-| Small worlds past Saturn, five of them beyond Neptune | 6 | 4 | 0 | 2 |
+| Small worlds past Saturn, five of them beyond Neptune | 8 | 6 | 0 | 2 |
 | A pair of suns that something keeps dimming | 1 | 0 | 1 | 0 |
-| **All** | **374** | **232** | **126** | **16** |
+| **All** | **385** | **235** | **134** | **16** |
 
-The strongest ones pass three marks at once. They are on no list we could read, we give them 90% or better, and the skeptic could not kill them. That leaves 175: 16 planets, 128 failed stars, 18 bodies that are either failed stars or the lightest real stars, 10 hidden stars and 3 small worlds. None of the 16 planets is in NASA's Exoplanet Archive, neither among its planets nor among its TESS candidates (copy of 24 December 2026). David Jütte has independently posted two of them since our first version: TIC 279475245 b on 28 December and TIC 180697782 b on 30 December.
+The strongest ones pass three marks at once. They are on no list we could read, we give them 90% or better, and the skeptic could not kill them. That leaves 178: 16 planets, 128 failed stars, 19 bodies that are either failed stars or the lightest real stars, 10 hidden stars and 5 small worlds. None of the 16 planets is in NASA's Exoplanet Archive, neither among its planets nor among its TESS candidates (copy of 24 December 2026). David Jütte has independently posted two of them since our first version: TIC 279475245 b on 28 December and TIC 180697782 b on 30 December.
 
 One of the maybes, TOI-987 b, is on NASA's list as a false alarm. We think that it is a planet, and say why in the catalog.
 
@@ -33,21 +33,26 @@ Each find goes to a second AI session with one job: kill it. This is where that 
 
 | Result | Rows |
 |---|---:|
-| It could not kill it ("stands") | 327 |
-| A real doubt is left, if only on one point ("shaken") | 40 |
+| It could not kill it ("stands") | 339 |
+| A real doubt is left, if only on one point ("shaken") | 39 |
 | Most likely it is not there ("nearly dead") | 1 |
 | It passed the tests of the session that worked on it, but no second one has tried to kill it | 6 |
 
-The odds in the catalog (column `chance_real`) are judgment, made after the checks. They are not the output of a formula. We kept the failures, too: `data/dead.csv` has 100 things that looked good and then died or could not be shown.
+The odds in the catalog (column `chance_real`) are judgment, made after the checks. They are not the output of a formula. We kept the failures, too: `data/dead.csv` has 131 things that looked good and then died or could not be shown.
 
 ## Added later on 31 December 2026 (version 2026-12-31.2)
 
-- **15 candidate planets the size of Jupiter, seen by two telescopes.** We searched 2.8 million star records of ESA's Gaia DR4 for repeating dips, on the graphics card of the same laptop, and looked for the same dips in NASA's TESS pictures. A skeptic then sorted out the pairs of stars. The 15 that are left have laps of 1.2 to 5.4 days and odds of 55 to 88%. Nobody has weighed them, and a small star of the same width would look alike. Two of them stand on a list of eclipsing pairs (V. Kostov and colleagues, 2025).
+- **60 failed stars and very light stars that travel with a brighter star**, 217 to 326 light-years away. We found them in the pictures of the UKIRT and VISTA telescopes. Two skeptics measured every one of them again with their own programs, and 58 of the 60 stood. Two are shaken. One of the 58 is on the list of dots that Richard Atkinson left out of his own catalog. None has a spectrum yet. At the bottom of the weight range they are failed stars, at the top the lightest real stars.
+- **16 candidate planets the size of Jupiter, seen by two telescopes.** We searched 2.8 million star records of ESA's Gaia DR4 for repeating dips, on the graphics card of the same laptop, and looked for the same dips in NASA's TESS pictures. A skeptic then sorted out the pairs of stars. The 16 that are left have laps of 1.2 to 5.4 days and odds of 55 to 88%. Nobody has weighed them, and a small star of the same width would look alike. Their stars are rich in metals, as the stars of big planets tend to be, and those of the pairs aren't. The skeptic thought of that test late, so we left it out of the odds. Two of them stand on a list of eclipsing pairs (V. Kostov and colleagues, 2025).
 - **Seven more came out of the same search and belong to others**, who posted them before us: Didh, Kirils, Jason Peyton, Justin Jinsik Kim. `data/taken.csv` has the links.
-- **Seven planets that were on somebody's list and now have a year or a ceiling for the weight.** TIC 318013179.01 (163.63 days, 1.8 times as heavy as Jupiter) and TIC 455238504.01 (33.876 days, 1.5 times) were known to the WINE team by a single dip. TIC 251057075 b (25.989 days) and TIC 136888285 b (27.778 days) got their year from new TESS pictures. TOI-2832.01, TOI-7743.01 and HATS699-050 b got a ceiling.
-- **Two worlds beyond Neptune**, F16 and F13, about 230 and 90 kilometers wide, seen over nine and eight years.
+- **38 more pairs of stars that eclipse each other**, from the same search. Most of them stand on the raw list of about 900,000 unvetted stars by Kostov and colleagues, but without a lap. We give the lap, the depth of both dips, and what kind of star the second one is.
+- **11 planets that were on somebody's list and now have a lap or a ceiling for the weight.** TIC 318013179.01 (163.63 days, 1.8 times as heavy as Jupiter) and TIC 455238504.01 (33.876 days, 1.5 times) were known to the WINE team by a single dip. TIC 251057075 b (25.989 days) and TIC 136888285 b (27.778 days) got their lap from new TESS pictures. TOI-2832.01, TOI-7743.01, HATS699-050 b, TIC 92304420.01, TIC 235039711.01, TIC 186072225.01 and TIC 143842198.03 got a ceiling.
+- **Four planets that cross rarely**, all at stars where volunteers or others had seen the first dips: a second body at TIC 139470998 (new), a clock for the first one, the second dip of TIC 398734374, and a lap that shrinks at TIC 60479865.
+- **Four worlds beyond Neptune:** F16, F13, F12 and F09, about 90 to 230 kilometers wide, seen over 2 to 9 years. All four showed up again in pictures that the search had not used.
 - **A failed star that drifts alone** next to the bright star 6 Sextantis on the sky: CWISE J095116.50-041335.1, type T2 to T4.
-- **Two bodies at the planet line in young groups:** a dot of about 11 Jupiters that moves with a red dwarf 269 light-years away (Gaia DR3 5844883348015456640, 88%), and 2MASS J12001178-7812326, a member of the group around epsilon Chamaeleontis with about 12.
+- **Two bodies at the planet line in young groups:** a dot of about 10 Jupiters that moves with a red dwarf 269 light-years away (Gaia DR3 5844883348015456640, 88%), and 2MASS J12001178-7812326, a member of the group around epsilon Chamaeleontis with about 12.
+- **Gone:** the last lead that we could not decide, TIC 158458147, is a pair of stars. The other nine are in the table now. 26 stars of the Gaia search went to `data/dead.csv`, most of them because TESS does not see the dips.
+- **The strongest list went from 125 to 178.** Partners that may weigh 80 Jupiters or more now have a line of their own there, because they may be real stars.
 
 ## What changed on 31 December 2026
 
@@ -79,12 +84,12 @@ The odds in the catalog (column `chance_real`) are judgment, made after the chec
 | File | What it holds |
 |---|---|
 | `data/finds.csv`, `data/finds.json` | the catalog, one row per body, the same rows in both |
-| `data/star_pairs.csv` | 74 pairs of stars that eclipse each other, and who had which one first |
+| `data/star_pairs.csv` | 112 pairs of stars that eclipse each other, and who had which one first |
 | `data/COLUMNS.md` | what every column means |
 | `data/counts.json` | the totals by kind, list and verdict, made from the catalog |
 | `data/dead.csv` | what looked good and died, what killed it, and who checked |
 | `data/clock_notes.csv` | four candidates of NASA's list whose listed lap has run off by a day or more. Not finds of ours, and not counted |
-| `data/taken.csv` | what turned out to belong to somebody else, wholly or in part: 461 entries with name, date and link |
+| `data/taken.csv` | what turned out to belong to somebody else, wholly or in part: 483 entries with name, date and link |
 | `data/gaia460_vetted.csv` | our verdict on 460 stars that ESA listed in December 2026: 94 pass every planet test |
 | `data/gaia460_COLUMNS.md` | the guide to that file |
 | `data/clashes.md` | where our own notes disagree, and which number we used |

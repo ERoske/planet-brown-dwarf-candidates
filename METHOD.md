@@ -89,14 +89,12 @@ Nothing is a result, too. These are not in `data/`.
 
 ## Leads we could not decide
 
-These are in no table, because we could not say yes or no. Our odds that a planet-sized body is behind each one are in brackets.
+These are in no table, because we could not say yes or no.
 
-- One or two rare dips, and speeds that shut out a heavy body for some of the possible laps, but not for all: TYC 5876-110-1 (80%), TYC 205-1970-1 (70%), TIC 318013179 (50%) and TYC 9126-1532-1 (50%). The same kind of dips, but the star itself may be two equal stars: TYC 6768-1482-1 (65%).
-- A third body around TOI-6710, seen by the volunteer spencer: two equal dips, 694.225 days apart. Its year is that number divided by a whole number from 1 to 8.
 - No planets, but companions of pulsating stars whose lap or weight stays open: HIP 86525 (a failed star of 43 to 55 Jupiters, about 3,000 days), kappa Doradus (0.46 to 1 Sun, 14 or 28 years) and HD 40646 (about 0.5 Suns, 679 to 931 days).
-- Twin stars so close together that we can't tell which one dims, every 9.2958 days: TIC 158458147 (about 40%).
-- A swing in step with the dips, but on few nights: TOI-2832.01 (5 nights), TOI-7743.01 (9 nights) and the HATSouth star HATS699-050 (4 nights).
 - About 30 stars with single dips for which the search made the list of possible years shorter but left more than one.
+
+Version 2026-12-31 had ten more leads here. We went through all of them. Nine are in `data/finds.csv` now, with a lap or with a ceiling for the weight. The tenth, TIC 158458147, is a pair of stars and went to `data/dead.csv`.
 
 ## The skeptics
 
