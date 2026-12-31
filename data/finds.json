@@ -11478,7 +11478,7 @@
   "what_is_new": "The dips repeat in the light of two telescopes: 6 visits of Gaia during a dip (1.3% deep) and 30 dips in TESS. We found them with a search of 2.8 million star records on a graphics card. No weight is measured. The star is also in the raw list of about 900,000 unvetted stars by Kostov and colleagues (2025), without a lap.",
   "who_measured": "ESA's Gaia DR4 light and NASA's TESS pictures",
   "next_dates_utc": "2027-01-03 11:54; 2027-01-08 20:27; 2027-01-14 05:01",
-  "strongest_doubt": "1.9 Jupiters is too wide for a planet this cool, unless my star width (1.5 Suns) is 10 to 15% too big, as the dip itself says. A small star or a failed star of Jupiter's width would look alike (20%), and so would a pair of like stars with twice the lap (13%).",
+  "strongest_doubt": "1.9 Jupiters is too wide for a planet this cool, unless our star width (1.5 Suns) is 10 to 15% too big, as the dip itself says. A small star or a failed star of Jupiter's width would look alike (20%), and so would a pair of like stars with twice the lap (13%).",
   "skeptic": "chkgpu: stands",
   "picture": null,
   "source": "gpu; chkgpu"

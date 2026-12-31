@@ -4,7 +4,7 @@
 
 Version 2026-12-31.2. Permanent copy and citation number: [doi.org/10.5281/zenodo.25647052](https://doi.org/10.5281/zenodo.25647052) always leads to the newest version. The first version, of 25 December 2026, is [doi.org/10.5281/zenodo.25647053](https://doi.org/10.5281/zenodo.25647053).
 
-This folder lists 385 faint bodies that seem to be out there, and 112 pairs of stars that eclipse each other. Nearly half of the bodies are planets of other stars. We saw them in measurements that space agencies and observatories had already put in the open. The search ran in the last week of December 2026, on one laptop.
+This folder lists 385 faint bodies that seem to be out there, and 111 pairs of stars that eclipse each other. About two in five of the bodies are planets of other stars. We saw them in measurements that space agencies and observatories had already put in the open. The search ran in the last week of December 2026, on one laptop.
 
 Every entry is a candidate. Some of them are surely wrong.
 
@@ -45,7 +45,7 @@ The odds in the catalog (column `chance_real`) are judgment, made after the chec
 - **60 failed stars and very light stars that travel with a brighter star**, 217 to 326 light-years away. We found them in the pictures of the UKIRT and VISTA telescopes. Two skeptics measured every one of them again with their own programs, and 58 of the 60 stood. Two are shaken. One of the 58 is on the list of dots that Richard Atkinson left out of his own catalog. None has a spectrum yet. At the bottom of the weight range they are failed stars, at the top the lightest real stars.
 - **16 candidate planets the size of Jupiter, seen by two telescopes.** We searched 2.8 million star records of ESA's Gaia DR4 for repeating dips, on the graphics card of the same laptop, and looked for the same dips in NASA's TESS pictures. A skeptic then sorted out the pairs of stars. The 16 that are left have laps of 1.2 to 5.4 days and odds of 55 to 88%. Nobody has weighed them, and a small star of the same width would look alike. Their stars are rich in metals, as the stars of big planets tend to be, and those of the pairs aren't. The skeptic thought of that test late, so we left it out of the odds. Two of them stand on a list of eclipsing pairs (V. Kostov and colleagues, 2025).
 - **Seven more came out of the same search and belong to others**, who posted them before us: Didh, Kirils, Jason Peyton, Justin Jinsik Kim. `data/taken.csv` has the links.
-- **38 more pairs of stars that eclipse each other**, from the same search. Most of them stand on the raw list of about 900,000 unvetted stars by Kostov and colleagues, but without a lap. We give the lap, the depth of both dips, and what kind of star the second one is.
+- **37 more pairs of stars that eclipse each other**, from the same search. Most of them stand on the raw list of about 900,000 unvetted stars by Kostov and colleagues, but without a lap. We give the lap, the depth of both dips, and what kind of star the second one is.
 - **11 planets that were on somebody's list and now have a lap or a ceiling for the weight.** TIC 318013179.01 (163.63 days, 1.8 times as heavy as Jupiter) and TIC 455238504.01 (33.876 days, 1.5 times) were known to the WINE team by a single dip. TIC 251057075 b (25.989 days) and TIC 136888285 b (27.778 days) got their lap from new TESS pictures. TOI-2832.01, TOI-7743.01, HATS699-050 b, TIC 92304420.01, TIC 235039711.01, TIC 186072225.01 and TIC 143842198.03 got a ceiling.
 - **Four planets that cross rarely**, all at stars where volunteers or others had seen the first dips: a second body at TIC 139470998 (new), a clock for the first one, the second dip of TIC 398734374, and a lap that shrinks at TIC 60479865.
 - **Four worlds beyond Neptune:** F16, F13, F12 and F09, about 90 to 230 kilometers wide, seen over 2 to 9 years. All four showed up again in pictures that the search had not used.
@@ -84,7 +84,7 @@ The odds in the catalog (column `chance_real`) are judgment, made after the chec
 | File | What it holds |
 |---|---|
 | `data/finds.csv`, `data/finds.json` | the catalog, one row per body, the same rows in both |
-| `data/star_pairs.csv` | 112 pairs of stars that eclipse each other, and who had which one first |
+| `data/star_pairs.csv` | 111 pairs of stars that eclipse each other, and who had which one first |
 | `data/COLUMNS.md` | what every column means |
 | `data/counts.json` | the totals by kind, list and verdict, made from the catalog |
 | `data/dead.csv` | what looked good and died, what killed it, and who checked |
