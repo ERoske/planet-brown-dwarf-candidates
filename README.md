@@ -2,9 +2,9 @@
 
 **This is a list of things in open telescope data that may be planets of other stars, failed stars and other faint bodies. Edward Roske directed the work, is responsible for the findings, and used Claude, an AI, to do much of the finding and verification. No astronomer has checked it. If you think that something here is wrong, or that it is yours, please [open an issue](../../issues) on GitHub.**
 
-Version 2026-12-31.8. Permanent copy and citation number: [doi.org/10.5281/zenodo.25647052](https://doi.org/10.5281/zenodo.25647052) always leads to the newest version. The first version, of 25 December 2026, is [doi.org/10.5281/zenodo.25647053](https://doi.org/10.5281/zenodo.25647053).
+Version 2026-12-31.9. Permanent copy and citation number: [doi.org/10.5281/zenodo.25647052](https://doi.org/10.5281/zenodo.25647052) always leads to the newest version. The first version, of 25 December 2026, is [doi.org/10.5281/zenodo.25647053](https://doi.org/10.5281/zenodo.25647053).
 
-This folder lists 414 faint bodies that seem to be out there, and 136 pairs of stars that eclipse each other. About two in five of the bodies are planets of other stars. We saw them in measurements that space agencies and observatories had already put in the open. The search ran in the last week of December 2026, on one laptop.
+This folder lists 415 faint bodies that seem to be out there, and 136 pairs of stars that eclipse each other. About two in five of the bodies are planets of other stars. We saw them in measurements that space agencies and observatories had already put in the open. The search ran in the last week of December 2026, on one laptop.
 
 Every entry is a candidate. Some of them are surely wrong.
 
@@ -12,7 +12,7 @@ Every entry is a candidate. Some of them are surely wrong.
 
 | What | Rows | On no list we could read | On a list as a maybe | Taken by somebody else |
 |---|---:|---:|---:|---:|
-| Planets of other stars | 173 | 58 | 104 | 11 |
+| Planets of other stars | 174 | 59 | 104 | 11 |
 | A planet with two suns | 1 | 1 | 0 | 0 |
 | Failed stars that drift alone (too heavy for a planet, too light to burn like a star) | 67 | 63 | 3 | 1 |
 | Unseen companions that pull a star around, and hidden small stars | 30 | 7 | 22 | 1 |
@@ -21,9 +21,9 @@ Every entry is a candidate. Some of them are surely wrong.
 | Flares made by a passing star with a small companion (lens events) | 4 | 4 | 0 | 0 |
 | Small worlds past Saturn, five of them beyond Neptune | 8 | 6 | 0 | 2 |
 | A pair of suns that something keeps dimming | 1 | 0 | 1 | 0 |
-| **All** | **414** | **261** | **134** | **19** |
+| **All** | **415** | **262** | **134** | **19** |
 
-The strongest ones pass three marks at once. They are on no list we could read, we give them 90% or better, and the skeptic could not kill them. That leaves 191: 18 planets, 132 failed stars, 26 bodies that are either failed stars or the lightest real stars, 10 hidden stars and 5 small worlds. None of the 18 planets is in NASA's Exoplanet Archive, neither among its planets nor among its TESS candidates (copy of 24 December 2026). David Jütte has independently posted two of them since our first version: TIC 279475245 b on 28 December and TIC 180697782 b on 30 December.
+The strongest ones pass three marks at once. They are on no list we could read, we give them 90% or better, and the skeptic could not kill them. That leaves 192: 19 planets, 132 failed stars, 26 bodies that are either failed stars or the lightest real stars, 10 hidden stars and 5 small worlds. None of the 19 planets is in NASA's Exoplanet Archive, neither among its planets nor among its TESS candidates (copy of 24 December 2026). David Jütte has independently posted two of them since our first version: TIC 279475245 b on 28 December and TIC 180697782 b on 30 December.
 
 One of the maybes, TOI-987 b, is on NASA's list as a false alarm. We think that it is a planet, and say why in the catalog.
 
@@ -33,12 +33,20 @@ Each find goes to a second AI session with one job: kill it. This is where that 
 
 | Result | Rows |
 |---|---:|
-| It could not kill it ("stands") | 368 |
+| It could not kill it ("stands") | 369 |
 | A real doubt is left, if only on one point ("shaken") | 39 |
 | Most likely it is not there ("nearly dead") | 1 |
 | It passed the tests of the session that worked on it, but no second one has tried to kill it | 6 |
 
 The odds in the catalog (column `chance_real`) are judgment, made after the checks. They are not the output of a formula. We kept the failures, too: `data/dead.csv` has 160 things that looked good and then died or could not be shown.
+
+## Added at 6 PM on 31 December 2026 (version 2026-12-31.9)
+
+- **A planet candidate with a year of one day, on no list we could read.** TIC 942263 b circles a star 4,700 light-years away in 24 hours and 36 minutes. It is 1.6 to 1.9 Jupiters wide, and our odds that it is a planet are 94%.
+  - TESS saw 150 of its dips in eight stretches between 2019 and 2026, and Gaia saw it on six visits. In both telescopes the star loses 1.6% of its light.
+  - The star doesn't swell in step with the lap, as it would beside a failed star or a small star.
+  - The strongest doubt: in Gaia the dip is deeper in red light than in blue, which could mean a faint red pair of stars hidden in the light (5%).
+  - Nobody has weighed it yet. The star is of magnitude 14.6, high in the sky of the south in January, and it dims every day.
 
 ## Added at 4:40 PM on 31 December 2026 (version 2026-12-31.8)
 

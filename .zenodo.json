@@ -1,7 +1,7 @@
 {
   "title": "Candidate planets, failed stars and other faint bodies from open data",
   "upload_type": "dataset",
-  "description": "<p>A catalog of 414 faint bodies that seem to be out there: 173 candidate planets of other stars, 67 failed stars (brown dwarfs) that drift alone, 120 wide pairs, and 54 other bodies (companions of stars, hidden stars, lens events, small worlds past Saturn, one planet with two suns, and one pair of stars that something keeps dimming), with a table of 136 pairs of stars that eclipse each other. They were found in measurements that space agencies and observatories had already made public, among them TESS, Gaia, SPHEREx, WISE, Euclid, Webb, HARPS, OGLE and KMTNet. 261 of the bodies are on no list we could read, 134 are on somebody's list as a maybe, and 19 belong to somebody else. 191 are on no list, have odds of 90% or better and survived a second check. The record also holds 160 things that looked good and died, 531 entries with credit to others, the methods and the programs. Every entry is a candidate. No astronomer has reviewed any of it, and nothing was tested with a new measurement. Edward Roske directed the work and is responsible for the findings. AI use: Claude (model Claude Opus 5.6), an AI made by Anthropic, did much of the finding and verification, and wrote the programs and the text.</p><p>Every entry is a candidate. No astronomer has reviewed any of it, and nothing was tested with a new measurement.</p><p>Edward Roske directed the work and is responsible for the findings. AI use: Claude (model Claude Opus 5.6), an AI made by Anthropic, did much of the finding and verification, and wrote the programs and the text.</p>",
+  "description": "<p>A catalog of 415 faint bodies that seem to be out there: 174 candidate planets of other stars, 67 failed stars (brown dwarfs) that drift alone, 120 wide pairs, and 54 other bodies (companions of stars, hidden stars, lens events, small worlds past Saturn, one planet with two suns, and one pair of stars that something keeps dimming), with a table of 136 pairs of stars that eclipse each other. They were found in measurements that space agencies and observatories had already made public, among them TESS, Gaia, SPHEREx, WISE, Euclid, Webb, HARPS, OGLE and KMTNet. 262 of the bodies are on no list we could read, 134 are on somebody's list as a maybe, and 19 belong to somebody else. 192 are on no list, have odds of 90% or better and survived a second check. The record also holds 160 things that looked good and died, 531 entries with credit to others, the methods and the programs. Every entry is a candidate. No astronomer has reviewed any of it, and nothing was tested with a new measurement. Edward Roske directed the work and is responsible for the findings. AI use: Claude (model Claude Opus 5.6), an AI made by Anthropic, did much of the finding and verification, and wrote the programs and the text.</p><p>Every entry is a candidate. No astronomer has reviewed any of it, and nothing was tested with a new measurement.</p><p>Edward Roske directed the work and is responsible for the findings. AI use: Claude (model Claude Opus 5.6), an AI made by Anthropic, did much of the finding and verification, and wrote the programs and the text.</p>",
   "creators": [
     {
       "name": "Roske, Edward",
@@ -10,7 +10,7 @@
   ],
   "access_right": "open",
   "license": "cc-by-4.0",
-  "version": "2026-12-31.8",
+  "version": "2026-12-31.9",
   "language": "eng",
   "keywords": [
     "exoplanets",
