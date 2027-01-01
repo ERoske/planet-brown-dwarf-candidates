@@ -10117,7 +10117,7 @@
  },
  {
   "name": "2MASS J11011935+5252233 + companion",
-  "other_names": "TYC 3824-657-1; Gaia DR3 837297796978625664 (the star); J110112.38+525144.3 (the companion, by its place in 2021)",
+  "other_names": "TYC 3824-657-1; Gaia DR3 837297796978625664 (the star); J110112.37+525144.0 (the companion, by its place in 2021)",
   "kind": "failed star",
   "ra_deg": 165.30264,
   "dec_deg": 52.86243,
@@ -10143,7 +10143,7 @@
   "chance_real": 95,
   "chance_unlisted": 85,
   "list_status": "on no list we could read",
-  "what_is_new": "The companion: a failed star of about type L8 to L9 that moves together with an orange dwarf star, 72.3 arcseconds or about 4,590 Earth-Sun distances from it. The weight is for an age of 0.6 to 1.4 billion years. We are 99% sure that the dot is real, and 95% sure that it belongs to the star. For less than 13 Jupiters we give only 3%.",
+  "what_is_new": "The companion: a failed star of about type L8 to L9 that moves together with an orange dwarf star, 72.6 arcseconds or about 4,610 Earth-Sun distances from it. The weight is for an age of 0.6 to 1.4 billion years. We are 99% sure that the dot is real, and 95% sure that it belongs to the star. For less than 13 Jupiters we give only 3%.",
   "who_measured": "UKIRT (UHS), the Mayall telescope (NOIRLab, Legacy surveys) and Pan-STARRS, 5 pictures from 2012 to 2023; Gaia; TESS for the spin of the star. L. Moranta and colleagues (2022) list the star, and K. El-Badry and colleagues (2021) list a red dwarf 2.2 arcseconds beside it",
   "next_dates_utc": null,
   "strongest_doubt": "At 72 arcseconds chance matters more than for the others: the whole search should give 0.04 to 0.08 look-alikes, maybe twice that. And the age rests on the star's slow spin, one turn in about 15 days. How old such a slow star is, the skeptic knew only from memory, because the server with the table refused it. There is no spectrum. Not checked for earlier claims: the full tables of J. Gagné and colleagues and of Backyard Worlds (both 2026), SIMBAD, and 16 lists of companions in VizieR that gave no answer.",
