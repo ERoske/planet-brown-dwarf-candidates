@@ -1,37 +1,37 @@
 {
- "finds": 422,
+ "finds": 420,
  "all": {
-  "all": 422,
-  "on no list we could read": 269,
+  "all": 420,
+  "on no list we could read": 267,
   "somebody's maybe": 117,
   "NASA maybe, weight is new": 16,
   "NASA's list marks it a false alarm": 1,
   "taken": 19,
-  "stands": 376,
+  "stands": 374,
   "shaken": 39,
   "nearly dead": 1,
   "passed our tests, no skeptic": 6,
   "not yet checked": 0
  },
  "strongest": {
-  "all": 194,
+  "all": 192,
   "planets": 21,
-  "failed stars": 132,
+  "failed stars": 131,
   "planets or failed stars": 0,
-  "failed stars or the lightest stars": 26,
+  "failed stars or the lightest stars": 25,
   "hidden stars": 10,
   "small worlds": 5,
   "lens events": 0
  },
  "by_kind": {
   "companion of a star": {
-   "all": 51,
-   "on no list we could read": 44,
+   "all": 49,
+   "on no list we could read": 42,
    "somebody's maybe": 7,
    "NASA maybe, weight is new": 0,
    "NASA's list marks it a false alarm": 0,
    "taken": 0,
-   "stands": 45,
+   "stands": 43,
    "shaken": 6,
    "nearly dead": 0,
    "passed our tests, no skeptic": 0,
@@ -248,13 +248,13 @@
    "not yet checked": 0
   },
   "wide pair": {
-   "all": 120,
-   "on no list we could read": 117,
+   "all": 118,
+   "on no list we could read": 115,
    "somebody's maybe": 3,
    "NASA maybe, weight is new": 0,
    "NASA's list marks it a false alarm": 0,
    "taken": 0,
-   "stands": 117,
+   "stands": 115,
    "shaken": 3,
    "nearly dead": 0,
    "passed our tests, no skeptic": 0,
@@ -262,7 +262,7 @@
   }
  },
  "dead": 161,
- "taken_entries": 601,
+ "taken_entries": 603,
  "gaia460_stars": 460,
  "gaia460_pass": 94
 }

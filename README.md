@@ -2,9 +2,9 @@
 
 **This is a list of things in open telescope data that may be planets of other stars, failed stars and other faint bodies. Edward Roske directed the work, is responsible for the findings, and used Claude, an AI, to do much of the finding and verification. No astronomer has checked it. If you think that something here is wrong, or that it is yours, please [open an issue](../../issues) on GitHub.**
 
-Version 2026-12-31.11. Permanent copy and citation number: [doi.org/10.5281/zenodo.25647052](https://doi.org/10.5281/zenodo.25647052) always leads to the newest version. The first version, of 25 December 2026, is [doi.org/10.5281/zenodo.25647053](https://doi.org/10.5281/zenodo.25647053).
+Version 2027-01-01. Permanent copy and citation number: [doi.org/10.5281/zenodo.25647052](https://doi.org/10.5281/zenodo.25647052) always leads to the newest version. The first version, of 25 December 2026, is [doi.org/10.5281/zenodo.25647053](https://doi.org/10.5281/zenodo.25647053).
 
-This folder lists 422 faint bodies that seem to be out there, and 195 pairs of stars that eclipse each other. About two in five of the bodies are planets of other stars. We saw them in measurements that space agencies and observatories had already put in the open. The search ran in the last week of December 2026, on one laptop.
+This folder lists 420 faint bodies that seem to be out there, and 195 pairs of stars that eclipse each other. About two in five of the bodies are planets of other stars. We saw them in measurements that space agencies and observatories had already put in the open. The search ran in the last week of December 2026, on one laptop.
 
 Every entry is a candidate. Some of them are surely wrong.
 
@@ -16,14 +16,14 @@ Every entry is a candidate. Some of them are surely wrong.
 | A planet with two suns | 1 | 1 | 0 | 0 |
 | Failed stars that drift alone (too heavy for a planet, too light to burn like a star) | 67 | 63 | 3 | 1 |
 | Unseen companions that pull a star around, and hidden small stars | 30 | 7 | 22 | 1 |
-| Wide pairs: two bodies far apart that travel together | 120 | 117 | 3 | 0 |
+| Wide pairs: two bodies far apart that travel together | 118 | 115 | 3 | 0 |
 | Hidden third stars beside a pair that eclipses | 10 | 5 | 1 | 4 |
 | Flares made by a passing star with a small companion (lens events) | 4 | 4 | 0 | 0 |
 | Small worlds past Saturn, five of them beyond Neptune | 8 | 6 | 0 | 2 |
 | A pair of suns that something keeps dimming | 1 | 0 | 1 | 0 |
-| **All** | **422** | **269** | **134** | **19** |
+| **All** | **420** | **267** | **134** | **19** |
 
-The strongest ones pass three marks at once. They are on no list we could read, we give them 90% or better, and the skeptic could not kill them. That leaves 194: 21 planets, 132 failed stars, 26 bodies that are either failed stars or the lightest real stars, 10 hidden stars and 5 small worlds. None of the 21 planets is in NASA's Exoplanet Archive, neither among its planets nor among its TESS candidates (copy of 24 December 2026). David Jütte has independently posted two of them since our first version: TIC 279475245 b on 28 December and TIC 180697782 b on 30 December.
+The strongest ones pass three marks at once. They are on no list we could read, we give them 90% or better, and the skeptic could not kill them. That leaves 192: 21 planets, 131 failed stars, 25 bodies that are either failed stars or the lightest real stars, 10 hidden stars and 5 small worlds. None of the 21 planets is in NASA's Exoplanet Archive, neither among its planets nor among its TESS candidates (copy of 24 December 2026). David Jütte has independently posted two of them since our first version: TIC 279475245 b on 28 December and TIC 180697782 b on 30 December.
 
 One of the maybes, TOI-987 b, is on NASA's list as a false alarm. We think that it is a planet, and say why in the catalog.
 
@@ -33,12 +33,24 @@ Each find goes to a second AI session with one job: kill it. This is where that 
 
 | Result | Rows |
 |---|---:|
-| It could not kill it ("stands") | 376 |
+| It could not kill it ("stands") | 374 |
 | A real doubt is left, if only on one point ("shaken") | 39 |
 | Most likely it is not there ("nearly dead") | 1 |
 | It passed the tests of the session that worked on it, but no second one has tried to kill it | 6 |
 
 The odds in the catalog (column `chance_real`) are judgment, made after the checks. They are not the output of a formula. We kept the failures, too: `data/dead.csv` has 161 things that looked good and then died or could not be shown.
+
+## Measured again on 1 January 2027 (version 2027-01-01)
+
+- **117 pairs of a star and a cold companion have fresh measurements.** We measured the angle and the gap between the two, mostly on archive pictures: 502 measurements from 1997 to 2024, and 459 of them come from the pictures themselves. A dot that stands still is ruled out in all 117 pairs. One that travels with the star fits in 116 of them. The one beside CD-72 1700 drifts a little, which may be its own orbit. `data/companion_pairs.csv` has one row per pair, and `data/companion_measurements.csv` has every measurement. We made these tables for a short journal note and for the Washington Double Star Catalog.
+- **Four of these companions already had a public spectrum, and we had missed it.** SDSS files the one beside 2MASS J02075642+2357096 as an L dwarf (one of the warmer failed stars, or one of the lightest real stars). DESI files the other three as galaxies billions of light-years away, which is its usual mistake with L dwarfs. Ramarao Tata and colleagues described that mistake in November 2026 ([arXiv 2611.21896](https://arxiv.org/abs/2611.21896)). They worked out the types of 10,792 DESI spectra of small cold stars, and once that list is public, some of our three may turn out to be on it. We held all four against known L dwarfs, and took off the light of the bright star that leaks into such a spectrum. Three are L dwarfs. The ones beside 2MASS J02075642+2357096 and 2MASS J17520372+3055409 are L2, give or take one type. The one beside 2MASS J14314714+3744568 is L3, give or take two, where we had L8. The fourth, beside 2MASS J15042797+3508041, is too faint to tell.
+- **One of them moves at the speed of its star.** It comes toward us at 70 kilometers a second, give or take 5, and its star, 2MASS J17520372+3055409, does so at 69.9, give or take 3. Of 59 very cool dwarfs, most of them type L, whose speeds Cullen Blake and colleagues published in 2010, none comes within 27 kilometers a second of that, so chance is a poor explanation. The one beside 2MASS J02075642+2357096 fits its star, too, but its speed is rougher: 12 kilometers a second away from us, give or take 8, against 14.
+- **Others had measured the motion of three companions before us.** Leigh Smith and colleagues list them in a big table of 2014 ([paper](https://doi.org/10.1093/mnras/stt2156)), and we found it only now. The three stars, 2MASS J08211288+2124246, 2MASS J12333835-0024144 and 2MASS J13285435-0023576, are in the same table. Nothing there says that star and dot belong together, but the motions agree.
+- **Two pairs belong to others.** Zachary Hartman and Sébastien Lépine published the dot beside 2MASS J14095125+2708078 in 2020, and the Supplement of the Washington Double Star Catalog has it. Adhir Badul had LP 490-57 with its companion on 7 December 2026, in a program behind [Badul's list](https://doi.org/10.5281/zenodo.24956918). We had missed both, and `data/taken.csv` has them now. After that we searched tables from more than 200 other catalogs and the text of 588 papers for all 117 pairs, and none of them has one.
+- **Five cold dots had names before us.** Jonathan Gagné's [MOCA database](https://doi.org/10.5281/zenodo.18166118) lists the one beside 2MASS J10002692+2742062 as a T dwarf, and three more by name only. Feige Wang and colleagues looked at the one beside 2MASS J15154556+2825521 in 2017, when they hunted for quasars ([paper](https://doi.org/10.3847/1538-4357/aa689f)). None of them mentions the star. The rows say so now.
+- **Nine companions are too bright for their type.** We held the brightness of every companion against normal dwarfs (Trent Dupuy and Michael Liu, 2012). These nine are 0.8 to 1.3 magnitudes too bright, so each may be two bodies in one dot, or our type is wrong. Their rows say so.
+- **Small corrections.** The gaps and distances in the catalog now match the new measurements. Most of them moved by less than 1%. The largest shifts: the dot beside 2MASS J01312394+5113117 is 10.5 arcseconds from its star, and we had 9.9. And 2MASS J06165535+0254366 is 249 light-years away by Gaia's fourth release, where we had 226 from the third. Two cold dots also got the prefix that their finders use, CWISE where we had BYW: the ones beside HD 10611 and V889 Herculis.
+- **The strongest list went from 194 to 192.**
 
 ## Added at 8:30 PM on 31 December 2026 (version 2026-12-31.11)
 
@@ -136,7 +148,7 @@ The odds in the catalog (column `chance_real`) are judgment, made after the chec
 
 ## Added later on 31 December 2026 (version 2026-12-31.2)
 
-- **60 failed stars and very light stars that travel with a brighter star**, 217 to 326 light-years away. We found them in the pictures of the UKIRT and VISTA telescopes. Two skeptics measured every one of them again with their own programs, and 58 of the 60 stood. Two are shaken. One of the 58 is on the list of dots that Richard Atkinson left out of their own catalog. None has a spectrum yet. At the bottom of the weight range they are failed stars, at the top the lightest real stars.
+- **60 failed stars and very light stars that travel with a brighter star**, 217 to 326 light-years away. We found them in the pictures of the UKIRT and VISTA telescopes. Two skeptics measured every one of them again with their own programs, and 58 of the 60 stood. Two are shaken. One of the 58 is on the list of dots that Richard Atkinson left out of their own catalog. We knew of no spectrum of them then; four turned out to have one (see version 2027-01-01). At the bottom of the weight range they are failed stars, at the top the lightest real stars.
 - **16 candidate planets the size of Jupiter, seen by two telescopes.** We searched 2.8 million star records of ESA's Gaia DR4 for repeating dips, on the graphics card of the same laptop, and looked for the same dips in NASA's TESS pictures. A skeptic then sorted out the pairs of stars. The 16 that are left have laps of 1.2 to 5.4 days and odds of 55 to 88%. Nobody has weighed them, and a small star of the same width would look alike. Their stars are rich in metals, as the stars of big planets tend to be, and those of the pairs aren't. The skeptic thought of that test late, so we left it out of the odds. Two of them stand on a list of eclipsing pairs (V. Kostov and colleagues, 2025). Two others had been posted by Peter Knowles five days earlier, and one is on the list of Jason Peyton (see version 2026-12-31.3).
 - **Seven more came out of the same search and belong to others**, who posted them before us: Didh, Kirils, Jason Peyton, Justin Jinsik Kim. `data/taken.csv` has the links.
 - **37 more pairs of stars that eclipse each other**, from the same search. Most of them stand on the raw list of about 900,000 unvetted stars by Kostov and colleagues, but without a lap. We give the lap, the depth of both dips, and what kind of star the second one is.
@@ -179,11 +191,13 @@ The odds in the catalog (column `chance_real`) are judgment, made after the chec
 |---|---|
 | `data/finds.csv`, `data/finds.json` | the catalog, one row per body, the same rows in both |
 | `data/star_pairs.csv` | 195 pairs of stars that eclipse each other, and who had which one first |
+| `data/companion_pairs.csv`, `.txt` | 117 stars with a cold companion, measured again on 1 January 2027: one row per pair. The `.txt` file holds the same as plain text, with its own guide on top |
+| `data/companion_measurements.csv`, `.txt` | all 502 measurements of these pairs, with date, angle, gap, error, telescope and method |
 | `data/COLUMNS.md` | what every column means |
 | `data/counts.json` | the totals by kind, list and verdict, made from the catalog |
 | `data/dead.csv` | what looked good and died, what killed it, and who checked |
 | `data/clock_notes.csv` | four candidates of NASA's list whose listed lap has run off by a day or more. Not finds of ours, and not counted |
-| `data/taken.csv` | what turned out to belong to somebody else, wholly or in part: 601 entries with name, date and link |
+| `data/taken.csv` | what turned out to belong to somebody else, wholly or in part: 603 entries with name, date and link |
 | `data/gaia460_vetted.csv` | our verdict on 460 stars that ESA listed in December 2026: 94 pass every planet test |
 | `data/gaia460_COLUMNS.md` | the guide to that file |
 | `data/clashes.md` | where our own notes disagree, and which number we used |

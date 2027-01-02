@@ -2,7 +2,7 @@
 
 These are the search engines and checkers behind the finds in `data/finds.csv`. We cleaned them up, put a comment on top of each and took our own folder names out. They are here so that you can read exactly what we did. They are not a finished package.
 
-**How far they were tried.** The searches ran with the original versions. After the clean-up we ran most programs again on data that we had already downloaded. The last column says which. We did not run the parts that talk to the network again.
+**How far they were tried.** The searches ran with the original versions. After the clean-up we ran most programs again on data that we had already downloaded. The last column says which. We did not run the parts that talk to the network again, except for `companion_gap.py`.
 
 ## What you need
 
@@ -65,6 +65,9 @@ Folders are set by names in the environment. Without them each program looks in 
 | `compare_spectra.py` | failed star, galaxy, quasar or dust? | spectra of known objects | ran on 1 object against 46 known ones: same numbers as the original program |
 | `webb_search.py` | failed stars among Webb's spectra | spectra from the DAWN archive | ran on 22 spectra from our own copy: the failed star in our catalog wins by a gain of 71 |
 | `wide_pairs.py` | do two bodies travel together? | tables of motions and distances | ran on the full tables: the same 37 pairs as the original program |
+| `companion_gap.py` | angle and gap between a star and a faint dot beside it, with made-up dots for the error | a picture from UKIRT, VISTA, the Dark Energy Camera or Mosaic-3 (it can fetch the first two itself), the star's numbers, and a table of the Gaia stars around it | ran on 22 pictures of 12 pairs from three telescopes, and fetched two stars again: same numbers as the original program. Not tried on Mosaic-3 |
+| `companion_ride.py` | does the dot move with the star, or does it stand still on the sky? | `data/companion_measurements.txt` and `data/star_motions.csv` | ran on all 117 pairs: same sums as the original program |
+| `sky_tools.py` | places on the sky, sky maps, and a reader for FITS pictures | nothing | used by the two above |
 
 ## Third stars and small worlds
 
