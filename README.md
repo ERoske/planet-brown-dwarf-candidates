@@ -2,7 +2,7 @@
 
 **This is a list of things in open telescope data that may be planets of other stars, failed stars and other faint bodies. Edward Roske directed the work, is responsible for the findings, and used Claude, an AI, to do much of the finding and verification. No astronomer has checked it. If you think that something here is wrong, or that it is yours, please [open an issue](../../issues) on GitHub.**
 
-Version 2027-01-01. Permanent copy and citation number: [doi.org/10.5281/zenodo.25647052](https://doi.org/10.5281/zenodo.25647052) always leads to the newest version. The first version, of 25 December 2026, is [doi.org/10.5281/zenodo.25647053](https://doi.org/10.5281/zenodo.25647053).
+Version 2027-01-01.2. Permanent copy and citation number: [doi.org/10.5281/zenodo.25647052](https://doi.org/10.5281/zenodo.25647052) always leads to the newest version. The first version, of 25 December 2026, is [doi.org/10.5281/zenodo.25647053](https://doi.org/10.5281/zenodo.25647053).
 
 This folder lists 420 faint bodies that seem to be out there, and 195 pairs of stars that eclipse each other. About two in five of the bodies are planets of other stars. We saw them in measurements that space agencies and observatories had already put in the open. The search ran in the last week of December 2026, on one laptop.
 
@@ -298,7 +298,7 @@ Many of these bodies were on somebody's list before we looked. `data/taken.csv` 
 - Emmanuel B. Cao's list of 32,651 candidates ([Zenodo 24233587](https://doi.org/10.5281/zenodo.24233587)) is locked. Thomas A. Butz Jr. shows only fingerprints of the list ([Zenodo 25393701](https://doi.org/10.5281/zenodo.25393701)).
 - The result file of OpenOrbit ([arXiv 2612.30798](https://arxiv.org/abs/2612.30798)) could not be read by a program. Some of our candidates from star positions may be in it.
 - Two lists of young cold bodies were closed to us. J. Gagné and colleagues (2026) have a table of 455, and the open copy of the paper ([arXiv 2602.15695](https://arxiv.org/abs/2602.15695)) prints 20. Rena Lee (2024, [arXiv 2312.15792](https://arxiv.org/abs/2312.15792)) gives out the catalog only on request. The dots beside our young stars could be in them. The newest paper of Backyard Worlds (A. Schneider and colleagues 2026) has a long table of cold bodies that we could not read in full. Other dots beside our stars could be in that one.
-- We have no telescope. Nothing here was tested with a new measurement.
+- We have no telescope. Nothing here was tested with a new observation.
 
 ## License and citation
 
